@@ -7,6 +7,3 @@
 #
 # Ejemplo:
 # TNT Novelas
-Tlnovelas
-Az Corazon (720p)
-Az Cinema (1080p)

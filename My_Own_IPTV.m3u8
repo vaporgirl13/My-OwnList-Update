@@ -77,10 +77,6 @@ https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 http://181.78.79.131:8000/play/a0na
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/VGnbWjO.png" tvg-id="PasionesLatinAmerica.us@SD",Pasiones
 http://15.204.246.24:8080/PasionesHD/index.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s37232_dark_360w_270h.png" tvg-id="TlnovelasMexico.mx@SD",Tlnovelas
-http://167.249.23.102:8000/play/a0g8/index.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/KIpSdQC.png" tvg-id="AzCorazon.mx@SD",Az Corazon (720p)
-http://200.115.120.1:8000/play/ca020/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90653_dark_360w_270h.png" tvg-id="AMCLatinAmerica.us@Panregional",AMC
 http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" tvg-id="BomCine.es@SD",Bom Cine (576p)
@@ -174,8 +170,6 @@ http://15.204.246.24:8080/UniversalHD/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG003294GF.png_dark_360w_270h.png" tvg-id="WarnerChannel.us@South",Warner Channel Sur
 http://38.134.250.110:8000/play/a029/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/B5UN7C8.png" tvg-id="AzCinema.mx@SD",Az Cinema (1080p)
-http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 #EXTINF:-1 group-title="Series" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-id="AMCenEspanol.us@SD",AMC en Espanol (1080p)
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Series" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-id="AMCenEspanol.us@SD",AMC en Español
