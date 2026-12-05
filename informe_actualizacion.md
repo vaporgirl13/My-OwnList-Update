@@ -1,8 +1,8 @@
 # Informe de actualizacion de listas
 
-- Canales revisados: 167
-- Sin cambios: 145
-- Enlaces actualizados: 5
+- Canales revisados: 170
+- Sin cambios: 152
+- Enlaces actualizados: 1
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
 
@@ -10,25 +10,24 @@
 
 | Lista | Canal | Antes | Ahora |
 |---|---|---|---|
-| My_Own_IPTV.m3u8 | El Trece Internacional Latin America | 45.184.109.10 | cdnbarinas.tvzamora.com |
-| My_Own_IPTV.m3u8 | HBO Pop | 15.204.246.24:8080 | cdnbarinas.tvzamora.com |
-| My_Own_IPTV.m3u8 | HBO Xtreme Latin America | 181.78.61.202:8000 | cdnbarinas.tvzamora.com |
-| My_Own_IPTV.m3u8 | Discovery Science Latin America (720p) | 45.171.64.30:6060 | cdnbarinas.tvzamora.com |
-| My_Own_IPTV.m3u8 | Animal Planet | 15.204.246.24:8080 | cdnbarinas.tvzamora.com |
+| My_Own_IPTV.m3u8 | Sony Movies | 15.204.246.24:8080 | cdnbarinas.tvzamora.com |
+
+## Canales que volvieron a la lista
+
+- **Az Cinema (1080p)** (My_Own_IPTV.m3u8) - orden tuya (reanudar.txt): `http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8`
+- **Tlnovelas** (My_Own_IPTV.m3u8) - orden tuya (reanudar.txt): `http://167.249.23.102:8000/play/a0g8/index.m3u8`
+- **Az Corazon (720p)** (My_Own_IPTV.m3u8) - orden tuya (reanudar.txt): `http://200.115.120.1:8000/play/ca020/index.m3u8`
 
 ## Canales en pausa
 
 Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 
-- **Az Cinema (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8`
-- **Az Corazon (720p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://200.115.120.1:8000/play/ca020/index.m3u8`
 - **Cartoonito** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.173.12.70:8000/play/a0hh`
 - **EU Music (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://stream.mcquack.net/261/index.m3u8`
 - **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://38.188.186.47:4000/play/a04n/index.m3u8`
 - **Quiero Musica** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://158.172.155.130:8000/play/a00a/index.m3u8`
 - **Red America TV (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `https://edge.enhdtv.com/redamerica/index.m3u8`
 - **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
-- **Tlnovelas** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://167.249.23.102:8000/play/a0g8/index.m3u8`
 
 ## Enlaces descartados que el index sigue publicando
 

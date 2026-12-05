@@ -1,16 +1,6 @@
 [
   {
     "archivo": "My_Own_IPTV.m3u8",
-    "canal": "Az Cinema (1080p)",
-    "tvg_id": "AzCinema.mx@SD",
-    "extinf": "#EXTINF:-1 group-title=\"Películas\" tvg-logo=\"https://i.imgur.com/B5UN7C8.png\" tvg-id=\"AzCinema.mx@SD\",Az Cinema (1080p)",
-    "extra": [],
-    "url": "http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8",
-    "url_index": "http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8",
-    "pausado": "2026-12-01"
-  },
-  {
-    "archivo": "My_Own_IPTV.m3u8",
     "canal": "Mi Musica Hits (720p)",
     "tvg_id": "MiMusicaHits.us@SD",
     "extinf": "#EXTINF:-1 group-title=\"Música\" tvg-logo=\"https://i.imgur.com/z9MlLFL.png\" tvg-id=\"MiMusicaHits.us@SD\",Mi Musica Hits (720p)",
@@ -61,32 +51,12 @@
   },
   {
     "archivo": "My_Own_IPTV.m3u8",
-    "canal": "Tlnovelas",
-    "tvg_id": "TlnovelasMexico.mx@SD",
-    "extinf": "#EXTINF:-1 group-title=\"Novelas\" tvg-logo=\"https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s37232_dark_360w_270h.png\" tvg-id=\"TlnovelasMexico.mx@SD\",Tlnovelas",
-    "extra": [],
-    "url": "http://167.249.23.102:8000/play/a0g8/index.m3u8",
-    "url_index": "http://167.249.23.102:8000/play/a0g8/index.m3u8",
-    "pausado": "2026-12-01"
-  },
-  {
-    "archivo": "My_Own_IPTV.m3u8",
     "canal": "Red America TV (1080p)",
     "tvg_id": "RedAmericaTV.bo@SD",
     "extinf": "#EXTINF:-1 tvg-id=\"RedAmericaTV.bo@SD\" tvg-logo=\"https://i.imgur.com/qYNmeDe.png\" group-title=\"Favoritos\",Red America TV (1080p)",
     "extra": [],
     "url": "https://edge.enhdtv.com/redamerica/index.m3u8",
     "url_index": "https://edge.enhdtv.com/redamerica/index.m3u8",
-    "pausado": "2026-12-01"
-  },
-  {
-    "archivo": "My_Own_IPTV.m3u8",
-    "canal": "Az Corazon (720p)",
-    "tvg_id": "AzCorazon.mx@SD",
-    "extinf": "#EXTINF:-1 group-title=\"Novelas\" tvg-logo=\"https://i.imgur.com/KIpSdQC.png\" tvg-id=\"AzCorazon.mx@SD\",Az Corazon (720p)",
-    "extra": [],
-    "url": "http://200.115.120.1:8000/play/ca020/index.m3u8",
-    "url_index": "http://200.115.120.1:8000/play/ca020/index.m3u8",
     "pausado": "2026-12-01"
   }
 ]
