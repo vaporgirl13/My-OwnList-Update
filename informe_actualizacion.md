@@ -6,14 +6,6 @@
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
 
-## Canales puestos en pausa
-
-Se quitaron de la lista. Vuelven solos cuando el index publique un enlace distinto.
-
-- **Tlnovelas** (My_Own_IPTV.m3u8) - ultimo enlace: `http://167.249.23.102:8000/play/a0g8/index.m3u8`
-- **Az Corazon (720p)** (My_Own_IPTV.m3u8) - ultimo enlace: `http://200.115.120.1:8000/play/ca020/index.m3u8`
-- **Az Cinema (1080p)** (My_Own_IPTV.m3u8) - ultimo enlace: `http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8`
-
 ## Canales en pausa
 
 Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
