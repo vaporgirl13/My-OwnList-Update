@@ -1,10 +1,20 @@
 # Informe de actualizacion de listas
 
-- Canales revisados: 168
-- Sin cambios: 140
-- Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 1
+- Canales revisados: 169
+- Sin cambios: 142
+- Enlaces actualizados: 1
+- Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
+
+## Enlaces actualizados
+
+| Lista | Canal | Antes | Ahora |
+|---|---|---|---|
+| My_Own_IPTV.m3u8 | Azteca Internacional | azt-mun.otteravision.com | 167.249.23.102:8000 |
+
+## Canales que volvieron a la lista
+
+- **Tlnovelas** (My_Own_IPTV.m3u8) - orden tuya (reanudar.txt): `http://167.249.23.102:8000/play/a0g8/index.m3u8`
 
 ## Canales en pausa
 
@@ -19,22 +29,6 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 - **Quiero Musica** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://158.172.155.130:8000/play/a00a/index.m3u8`
 - **Red America TV (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `https://edge.enhdtv.com/redamerica/index.m3u8`
 - **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
-- **Tlnovelas** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-05 - ultimo enlace: `http://167.249.23.102:8000/play/a0g8/index.m3u8`
-
-## Cambiados por estar marcados como caidos
-
-Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
-
-- **Azteca Internacional** (My_Own_IPTV.m3u8)
-  - descartado: `https://azt-mun.otteravision.com/azt/mun/mun.m3u8`
-  - nuevo: `http://167.249.23.102:8000/play/a0a3/index.m3u8` (del index, feed SD, calidad -)
-  - alternativas que quedan sin probar: 0
-
-## Marcados como caidos pero sin otro enlace
-
-No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_funcionan.txt; se vuelve a intentar en cada ejecucion.
-
-- **Azteca Internacional** (My_Own_IPTV.m3u8) - `https://azt-mun.otteravision.com/azt/mun/mun.m3u8`
 
 ## Enlaces descartados que el index sigue publicando
 
