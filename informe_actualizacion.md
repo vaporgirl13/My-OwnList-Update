@@ -3,7 +3,7 @@
 - Canales revisados: 168
 - Sin cambios: 140
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 0
+- Cambiados por estar marcados como caidos: 1
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
 
 ## Canales en pausa
@@ -21,12 +21,26 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 - **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
 - **Tlnovelas** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-05 - ultimo enlace: `http://167.249.23.102:8000/play/a0g8/index.m3u8`
 
+## Cambiados por estar marcados como caidos
+
+Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
+
+- **Azteca Internacional** (My_Own_IPTV.m3u8)
+  - descartado: `https://azt-mun.otteravision.com/azt/mun/mun.m3u8`
+  - nuevo: `http://167.249.23.102:8000/play/a0a3/index.m3u8` (del index, feed SD, calidad -)
+  - alternativas que quedan sin probar: 0
+
+## Marcados como caidos pero sin otro enlace
+
+No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_funcionan.txt; se vuelve a intentar en cada ejecucion.
+
+- **Azteca Internacional** (My_Own_IPTV.m3u8) - `https://azt-mun.otteravision.com/azt/mun/mun.m3u8`
+
 ## Enlaces descartados que el index sigue publicando
 
 Se conserva el enlace que tienes. Cuando el index publique otro distinto, se actualizara solo.
 
 - **Venevision (576p)** (My_Own_IPTV.m3u8) - `http://181.78.8.199:8000/play/a0if/index.m3u8`
-- **Azteca Internacional** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0a3/index.m3u8`
 - **Azteca Uno** (My_Own_IPTV.m3u8) - `http://38.44.109.41:8003/play/a033/index.m3u8`
 - **Las Estrellas** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/LasEstrellasHD/index.m3u8`
 - **Telemundo Internacional (1080p)** (My_Own_IPTV.m3u8) - `http://45.173.231.22:8000/play/a01h/index.m3u8`
@@ -50,7 +64,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **ESPN Premium HD (1080p)** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0ao/index.m3u8`
 - **ESPN 2 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8`
 - **ESPN** (My_Own_IPTV.m3u8) - `https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8`
-- **Azteca Internacional** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0a3/index.m3u8`
 
 ## No estan hoy en iptv-org
 
