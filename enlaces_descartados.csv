@@ -24,6 +24,7 @@ archivo,canal,url
 "My_Own_IPTV.m3u8","HGTV","http://38.87.224.19:2220/play/a01p/index.m3u8"
 "My_Own_IPTV.m3u8","History 2","http://138.121.15.230:9002/HISTORY-2/index.m3u8"
 "My_Own_IPTV.m3u8","Las Estrellas","http://15.204.246.24:8080/LasEstrellasHD/index.m3u8"
+"My_Own_IPTV.m3u8","Las Estrellas","http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8"
 "My_Own_IPTV.m3u8","Las Estrellas","http://38.44.109.41:8003/play/a0he"
 "My_Own_IPTV.m3u8","MTV","http://15.204.246.24:8080/MTVHD/index.m3u8"
 "My_Own_IPTV.m3u8","TLC","http://79.127.238.228:14433"

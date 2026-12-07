@@ -3,7 +3,7 @@
 - Canales revisados: 166
 - Sin cambios: 140
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 2
+- Cambiados por estar marcados como caidos: 1
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
 
 ## Canales en pausa
@@ -26,12 +26,8 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
 
 - **Las Estrellas** (My_Own_IPTV.m3u8)
-  - descartado: `http://38.44.109.41:8003/play/a0he`
-  - nuevo: `http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8` (alternativa publicada, feed SD, calidad 1080p)
-  - alternativas que quedan sin probar: 1
-- **USA Network** (My_Own_IPTV.m3u8)
-  - descartado: `http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/SYFY.stream/playlist.m3u8`
-  - nuevo: `https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8` (alternativa publicada, feed Panregional, calidad 1080p)
+  - descartado: `http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8`
+  - nuevo: `https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8` (alternativa publicada, feed SD, calidad 1080p)
   - alternativas que quedan sin probar: 0
 
 ## Enlaces descartados que el index sigue publicando
@@ -53,6 +49,7 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **Warner Channel Sur** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/WarnerChannelHD/index.m3u8`
 - **Disney Jr.** (My_Own_IPTV.m3u8) - `http://181.78.14.26:4000/play/a073/index.m3u8`
 - **History 2** (My_Own_IPTV.m3u8) - `http://138.121.15.230:9002/HISTORY-2/index.m3u8`
+- **USA Network** (My_Own_IPTV.m3u8) - `http://138.121.15.230:9002/USA/index.m3u8`
 - **MTV** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/MTVHD/index.m3u8`
 - **A&E** (My_Own_IPTV.m3u8) - `http://138.121.15.230:9002/A&E/index.m3u8`
 - **HGTV** (My_Own_IPTV.m3u8) - `http://38.87.224.19:2220/play/a01p/index.m3u8`
