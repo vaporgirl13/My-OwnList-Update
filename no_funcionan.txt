@@ -7,5 +7,5 @@
 #
 # Ejemplo:
 # TNT Novelas
-Cartoon Network Latin America North Atlantic
-Azteca Internacional
+USA Network
+Las Estrellas
