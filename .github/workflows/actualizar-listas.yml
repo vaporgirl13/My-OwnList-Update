@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: actualizar-listas-2
+  group: actualizar-listas
   cancel-in-progress: false
 jobs:
   actualizar:
