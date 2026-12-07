@@ -1,20 +1,10 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 169
-- Sin cambios: 142
-- Enlaces actualizados: 1
+- Sin cambios: 141
+- Enlaces actualizados: 0
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
-
-## Enlaces actualizados
-
-| Lista | Canal | Antes | Ahora |
-|---|---|---|---|
-| My_Own_IPTV.m3u8 | Azteca Internacional | azt-mun.otteravision.com | 167.249.23.102:8000 |
-
-## Canales que volvieron a la lista
-
-- **Tlnovelas** (My_Own_IPTV.m3u8) - orden tuya (reanudar.txt): `http://167.249.23.102:8000/play/a0g8/index.m3u8`
 
 ## Canales en pausa
 
@@ -29,6 +19,13 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 - **Quiero Musica** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://158.172.155.130:8000/play/a00a/index.m3u8`
 - **Red America TV (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `https://edge.enhdtv.com/redamerica/index.m3u8`
 - **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
+
+## Marcados como caidos pero sin otro enlace
+
+No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_funcionan.txt; se vuelve a intentar en cada ejecucion.
+
+- **Azteca Internacional** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0a3/index.m3u8`
+- **Azteca Internacional** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0a3/index.m3u8`
 
 ## Enlaces descartados que el index sigue publicando
 
