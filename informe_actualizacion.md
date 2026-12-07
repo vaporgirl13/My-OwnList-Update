@@ -1,9 +1,9 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 167
-- Sin cambios: 150
+- Sin cambios: 140
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 0
+- Cambiados por estar marcados como caidos: 10
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
 
 ## Canales en pausa
@@ -20,11 +20,61 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 - **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
 - **Tlnovelas** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-05 - ultimo enlace: `http://167.249.23.102:8000/play/a0g8/index.m3u8`
 
+## Cambiados por estar marcados como caidos
+
+Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
+
+- **Venevision (576p)** (My_Own_IPTV.m3u8)
+  - descartado: `http://181.78.8.199:8000/play/a0if/index.m3u8`
+  - nuevo: `http://200.59.191.177:8000/play/a0li/index.m3u8` (alternativa publicada, feed SD, calidad 480p)
+  - alternativas que quedan sin probar: 1
+- **Azteca Uno** (My_Own_IPTV.m3u8)
+  - descartado: `http://38.44.109.41:8003/play/a033/index.m3u8`
+  - nuevo: `https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8` (alternativa publicada, feed Plus1, calidad 720p)
+  - alternativas que quedan sin probar: 0
+- **Las Estrellas** (My_Own_IPTV.m3u8)
+  - descartado: `http://15.204.246.24:8080/LasEstrellasHD/index.m3u8`
+  - nuevo: `http://38.44.109.41:8003/play/a0he` (alternativa publicada, feed SD, calidad 1080p)
+  - alternativas que quedan sin probar: 2
+- **Golden Premier (1080p)** (My_Own_IPTV.m3u8)
+  - descartado: `http://200.57.28.141:8540/play/a0ln`
+  - nuevo: `http://200.229.147.210:9999/play/a00k/index.m3u8` (alternativa publicada, feed SD, calidad 1080p)
+  - alternativas que quedan sin probar: 0
+- **Golden Premier 2 (1080p)** (My_Own_IPTV.m3u8)
+  - descartado: `http://200.57.28.141:8540/play/a0lo`
+  - nuevo: `http://200.229.147.210:9999/play/a00l/index.m3u8` (alternativa publicada, feed SD, calidad 1080p)
+  - alternativas que quedan sin probar: 0
+- **Disney Jr.** (My_Own_IPTV.m3u8)
+  - descartado: `http://181.78.14.26:4000/play/a073/index.m3u8`
+  - nuevo: `http://190.14.10.19:16000/play/a02d/index.m3u8` (alternativa publicada, feed North, calidad 1080p)
+  - alternativas que quedan sin probar: 5
+- **USA Network** (My_Own_IPTV.m3u8)
+  - descartado: `http://138.121.15.230:9002/USA/index.m3u8`
+  - nuevo: `http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/SYFY.stream/playlist.m3u8` (alternativa publicada, feed Panregional, calidad 1080p)
+  - alternativas que quedan sin probar: 1
+- **MTV** (My_Own_IPTV.m3u8)
+  - descartado: `http://15.204.246.24:8080/MTVHD/index.m3u8`
+  - nuevo: `https://streaming.onnethn.com/MTV/playlist.m3u8` (alternativa publicada, feed Panregional, calidad 1080p)
+  - alternativas que quedan sin probar: 3
+- **A&E** (My_Own_IPTV.m3u8)
+  - descartado: `http://138.121.15.230:9002/A&E/index.m3u8`
+  - nuevo: `http://190.93.224.42/AYE/index.m3u8` (alternativa publicada, feed Panregional, calidad 1080p)
+  - alternativas que quedan sin probar: 3
+- **HGTV** (My_Own_IPTV.m3u8)
+  - descartado: `http://38.87.224.19:2220/play/a01p/index.m3u8`
+  - nuevo: `https://streaming.onnethn.com/HGTV/index.m3u8` (alternativa publicada, feed Panregional, calidad 720p)
+  - alternativas que quedan sin probar: 2
+
+## Marcados como caidos pero sin otro enlace
+
+No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_funcionan.txt; se vuelve a intentar en cada ejecucion.
+
+- **A24 (1080p)** (My_Own_IPTV.m3u8) - `https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true`
+
 ## Enlaces descartados que el index sigue publicando
 
 Se conserva el enlace que tienes. Cuando el index publique otro distinto, se actualizara solo.
 
-- **A24 (1080p)** (My_Own_IPTV.m3u8) - `http://138.59.227.20:8000/play/a05u/index.m3u8`
 - **Telemundo Internacional (1080p)** (My_Own_IPTV.m3u8) - `http://45.173.231.22:8000/play/a01h/index.m3u8`
 - **Caracol Internacional** (My_Own_IPTV.m3u8) - `http://45.5.117.57:8200/play/a0e9/index.m3u8`
 - **TNT Novelas** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0at/index.m3u8`
@@ -50,4 +100,9 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
   - alternativa publicada: feed SD, calidad 1080p
     - enlace: `https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8`
 - **Disney XD (United States) (720p)** (My_Own_IPTV.m3u8) - `DisneyXD.us@East`
+
+## Avisos
+
+- "Azteca Internacional" esta en no_funcionan.txt pero no aparece en mapa_global.csv (no viene de iptv-org o el nombre no coincide con el de tu lista); no se cambia.
+- "Cartoon Network Latin America North Atlantic" esta en no_funcionan.txt pero no aparece en mapa_global.csv (no viene de iptv-org o el nombre no coincide con el de tu lista); no se cambia.
 
