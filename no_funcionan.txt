@@ -7,6 +7,5 @@
 #
 # Ejemplo:
 # TNT Novelas
-A24 (1080p)
 Cartoon Network Latin America North Atlantic
 Azteca Internacional

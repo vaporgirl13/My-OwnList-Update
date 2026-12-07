@@ -9,4 +9,3 @@
 #
 # Ejemplo:
 # EU Music (1080p)
-A24 (1080p)

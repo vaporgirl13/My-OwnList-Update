@@ -56,9 +56,6 @@ http://190.93.224.42/AMERICA-TV/index.m3u8
 http://38.134.250.110:8000/play/a00i/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/UtFXjIn.png" tvg-id="Azteca7.mx@SD",Azteca 7 (1080p)
 http://187.245.231.226:8000/play/a0uz/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/LnXQkIU.png" tvg-id="A24.ar@SD",A24 (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/Og17U9N.png" tvg-id="ADN40.mx@SD",ADN 40 (720p)
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/rRxgBtI.png" tvg-id="AztecaUno.mx@Plus1" tvg-shift="-1",Azteca Uno -1
