@@ -3,7 +3,7 @@
 - Canales revisados: 169
 - Sin cambios: 138
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 2
+- Cambiados por estar marcados como caidos: 1
 - No estan hoy en iptv-org (se conserva el enlace anterior): 3
 
 ## Canales en pausa
@@ -24,14 +24,10 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 
 Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
 
-- **ESPN 6 Latin America (1080p)** (My_Own_IPTV.m3u8)
-  - descartado: `https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8`
-  - nuevo: `http://38.250.174.39:8199/play/a01a/index.m3u8` (alternativa publicada, feed SD, calidad 1080p)
-  - alternativas que quedan sin probar: 0
 - **ESPN** (My_Own_IPTV.m3u8)
-  - descartado: `http://181.78.211.244:8005/play/a08q/index.m3u8`
-  - nuevo: `http://190.61.47.54:8000/play/a004/index.m3u8` (alternativa publicada, feed Colombia, calidad 1080p)
-  - alternativas que quedan sin probar: 1
+  - descartado: `http://190.61.47.54:8000/play/a004/index.m3u8`
+  - nuevo: `https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8` (alternativa publicada, feed South, calidad 1080p)
+  - alternativas que quedan sin probar: 0
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -66,6 +62,7 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **HGTV** (My_Own_IPTV.m3u8) - `http://38.87.224.19:2220/play/a01p/index.m3u8`
 - **Fox Sports (1080p)** (My_Own_IPTV.m3u8) - `http://138.59.227.20:8000/play/a085/index.m3u8`
 - **ESPN Premium HD (1080p)** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0ao/index.m3u8`
+- **ESPN 6 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8`
 - **ESPN 2 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8`
 - **Azteca Internacional** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0a3/index.m3u8`
 
