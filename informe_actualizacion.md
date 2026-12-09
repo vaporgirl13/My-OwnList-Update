@@ -2,9 +2,15 @@
 
 - Canales revisados: 169
 - Sin cambios: 138
-- Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 1
+- Enlaces actualizados: 1
+- Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 3
+
+## Enlaces actualizados
+
+| Lista | Canal | Antes | Ahora |
+|---|---|---|---|
+| My_Own_IPTV.m3u8 | ESPN | 360tv-live1.boldmss.com | lilac19.pontiscloud.com |
 
 ## Canales en pausa
 
@@ -19,15 +25,6 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 - **Quiero Musica** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://158.172.155.130:8000/play/a00a/index.m3u8`
 - **Red America TV (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `https://edge.enhdtv.com/redamerica/index.m3u8`
 - **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
-
-## Cambiados por estar marcados como caidos
-
-Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
-
-- **ESPN** (My_Own_IPTV.m3u8)
-  - descartado: `http://190.61.47.54:8000/play/a004/index.m3u8`
-  - nuevo: `https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8` (alternativa publicada, feed South, calidad 1080p)
-  - alternativas que quedan sin probar: 0
 
 ## Marcados como caidos pero sin otro enlace
 
