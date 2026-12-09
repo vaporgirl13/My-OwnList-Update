@@ -8,3 +8,5 @@
 # Ejemplo:
 # TNT Novelas
 Tlnovelas
+ESPN
+ESPN 6 Latin America (1080p)
