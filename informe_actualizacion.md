@@ -1,7 +1,7 @@
 # Informe de actualizacion de listas
 
-- Canales revisados: 169
-- Sin cambios: 139
+- Canales revisados: 145
+- Sin cambios: 118
 - Enlaces actualizados: 1
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
@@ -38,13 +38,11 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 
 - **Venevision (576p)** (My_Own_IPTV.m3u8) - `http://181.78.8.199:8000/play/a0if/index.m3u8`
 - **Azteca Internacional** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0a3/index.m3u8`
-- **Azteca Uno** (My_Own_IPTV.m3u8) - `http://38.44.109.41:8003/play/a033/index.m3u8`
 - **Las Estrellas** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/LasEstrellasHD/index.m3u8`
 - **Telemundo Internacional (1080p)** (My_Own_IPTV.m3u8) - `http://45.173.231.22:8000/play/a01h/index.m3u8`
 - **Caracol Internacional** (My_Own_IPTV.m3u8) - `http://45.5.117.57:8200/play/a0e9/index.m3u8`
 - **TNT Novelas** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0at/index.m3u8`
 - **AMC** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/AMCHD/index.m3u8`
-- **Cosmos Tv** (My_Own_IPTV.m3u8) - `https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8`
 - **Golden Edge (1080p)** (My_Own_IPTV.m3u8) - `http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8`
 - **Golden Premier (1080p)** (My_Own_IPTV.m3u8) - `http://200.57.28.141:8540/play/a0ln`
 - **Golden Premier 2 (1080p)** (My_Own_IPTV.m3u8) - `http://200.57.28.141:8540/play/a0lo`
@@ -61,7 +59,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **ESPN 6 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8`
 - **ESPN 2 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8`
 - **ESPN** (My_Own_IPTV.m3u8) - `https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8`
-- **Azteca Internacional** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0a3/index.m3u8`
 
 ## No estan hoy en iptv-org
 
