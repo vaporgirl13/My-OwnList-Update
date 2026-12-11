@@ -1,30 +1,10 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 145
-- Sin cambios: 118
-- Enlaces actualizados: 1
+- Sin cambios: 119
+- Enlaces actualizados: 0
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
-
-## Enlaces actualizados
-
-| Lista | Canal | Antes | Ahora |
-|---|---|---|---|
-| My_Own_IPTV.m3u8 | Disney XD (United States) (720p) | 89.187.179.148:826 | chunk.tvnow247.today |
-
-## Canales en pausa
-
-Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
-
-- **A24 (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-07 - ultimo enlace: `https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true`
-- **Az Cinema (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-05 - ultimo enlace: `http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8`
-- **Az Corazon (720p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-05 - ultimo enlace: `http://200.115.120.1:8000/play/ca020/index.m3u8`
-- **Cartoonito** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.173.12.70:8000/play/a0hh`
-- **EU Music (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://stream.mcquack.net/261/index.m3u8`
-- **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://38.188.186.47:4000/play/a04n/index.m3u8`
-- **Quiero Musica** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://158.172.155.130:8000/play/a00a/index.m3u8`
-- **Red America TV (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `https://edge.enhdtv.com/redamerica/index.m3u8`
-- **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
 
 ## Marcados como caidos pero sin otro enlace
 
