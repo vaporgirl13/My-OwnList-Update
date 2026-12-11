@@ -1,349 +1,301 @@
-#EXTM3U x-generator="https://m3u4u.com/"
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/HyXYR2o.png" tvg-id="IVC.ve@Venezuela",IVC (480p)
+#EXTM3U x-generator="https://m3u4u.com/" url-tvg="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/epg_unificada.xml.gz" x-tvg-url="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/epg_unificada.xml.gz"
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/ivc-480p.png" tvg-id="IVC.ve@Venezuela",IVC (480p)
 http://200.59.191.177:8000/play/a00j/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17054_dark_360w_270h.png" tvg-id="CNNenEspanol.us@SD",CNN en Espanol (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cnn-en-espanol-1080p.png" tvg-id="CNNenEspanol.us@SD",CNN en Espanol (1080p)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/c1ME00r.png" tvg-id="Mega2.cl@SD",Mega 2 (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mega-2-1080p.png" tvg-id="Mega2.cl@SD",Mega 2 (1080p)
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/gm1m8hW.png" tvg-id="Venevision.ve@SD",Venevision (576p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/venevision-576p.png" tvg-id="Venevision.ve@SD",Venevision (576p)
 http://200.59.191.177:8000/play/a0li/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/eUzYZfg.png" tvg-id="ATV.pe@SD" tvg-shift="1",ATV
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/atv.png" tvg-id="ATV.pe@SD" tvg-shift="1",ATV
 http://190.93.224.42/ATV/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/cBC2Jre.png" tvg-id="Canal5.mx@XETTDT",Canal 5
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/canal-5.png" tvg-id="Canal5.mx@XETTDT",Canal 5
 http://45.5.118.152:8000/play/a03i/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/Vo6prbh.png" tvg-id="ElTreceInternacionalLatinAmerica.ar@SD",El Trece Internacional Latin America
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/el-trece-internacional-latin-america.png" tvg-id="ElTreceInternacionalLatinAmerica.ar@SD",El Trece Internacional Latin America
 https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/SrMPTfc.png" tvg-id="RCNHD2.co@SD",RCN HD2 (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/rcn-hd2-1080p.png" tvg-id="RCNHD2.co@SD",RCN HD2 (1080p)
 http://181.78.14.26:4000/play/a07m/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/RlZfR84.png" tvg-id="Mega.cl@SD",Mega
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mega.png" tvg-id="Mega.cl@SD",Mega
 http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/Fww94l9.png" tvg-id="CaracolHD2.co@SD",Caracol HD2 (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/caracol-hd2-1080p.png" tvg-id="CaracolHD2.co@SD",Caracol HD2 (1080p)
 http://181.78.14.26:4000/play/a00d/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/MOsWriY.png" tvg-id="Latina.pe@SD",Latina (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/latina-1080p.png" tvg-id="Latina.pe@SD",Latina (1080p)
 http://190.93.224.42/LATINA/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/vtGED07.jpg" tvg-id="VenevisionInternacional.ve@SD",Venevision Internacional (720p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/venevision-internacional-720p.png" tvg-id="VenevisionInternacional.ve@SD",Venevision Internacional (720p)
 https://vod2live.univtec.com/manifest/4c41c0d8-e2e4-43cc-bd43-79afe715e1b3.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/KLGeznX.png" tvg-id="UniTV.ve@SD",UniTV
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/unitv.png" tvg-id="UniTV.ve@SD",UniTV
 https://vcp6.myplaytv.com/unitv/unitv/playlist.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s79968_dark_360w_270h.png" tvg-id="AztecaInternacional.mx@SD",Azteca Internacional
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/azteca-internacional.png" tvg-id="AztecaInternacional.mx@SD",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s46607_dark_360w_270h.png" tvg-id="AztecaUno.mx@SD",Azteca Uno
-https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnIPTV/refs/heads/main/channels4_profile.jpg" tvg-id="IslaTV.ve@SD",IslaTV
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/islatv.png" tvg-id="IslaTV.ve@SD",IslaTV
 https://59d39900ebfb8.streamlock.net/islatv/islatv/playlist.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/0bqJksL.png" tvg-id="VepacoTV.ve@SD",Vepaco TV (480p)
-https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/cgIv5QK.png" tvg-id="Trece.py@SD",Trece (Paraguay)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/cxvkUvK.png" tvg-id="Televen.ve@SD",Televen (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/televen-1080p.png" tvg-id="Televen.ve@SD",Televen (1080p)
 http://38.134.250.110:8000/play/a02i/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/yuEou9C.png" tvg-id="GlobalTV.pe@SD",Global TV (Peru) (1080p)
-http://190.93.224.42/GLOBAL/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/v6nRdxQ.png" tvg-id="Globovision.ve@SD",Globovision (720p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/globovision-720p.png" tvg-id="Globovision.ve@SD",Globovision (720p)
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/TrgBAdA.png" tvg-id="ElTrece.ar@SD" http-referrer="https://vodgc.net",El Trece (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/el-trece-1080p.png" tvg-id="ElTrece.ar@SD" http-referrer="https://vodgc.net",El Trece (1080p)
 #EXTVLCOPT:http-referrer=https://vodgc.net
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/h7LWbt5.png" tvg-id="CaracolInternacional.co@SD",Caracol Internacional (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/caracol-internacional-1080p.png" tvg-id="CaracolInternacional.co@SD",Caracol Internacional (1080p)
 http://45.5.117.57:8200/play/a0e9/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/vKfOavW.png" tvg-id="CanalI.ve@SD",Canal I (1080p)
-https://streaming.canal-i.com/canal-i/live/master.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Bolivisi%C3%B3n2025.png" tvg-id="Bolivision.bo@LaPaz",Bolivision (1080p)
-http://190.181.61.93:8000/play/a00j/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png" tvg-id="AmericaTelevision.pe@SD",America Television (1080p)
-http://190.93.224.42/AMERICA-TV/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/5PhTaHp.png" tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/canal-rcn-1080p.png" tvg-id="CanalRCN.co@SD",Canal RCN (1080p)
 http://38.134.250.110:8000/play/a00i/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/UtFXjIn.png" tvg-id="Azteca7.mx@SD",Azteca 7 (1080p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/azteca-7-1080p.png" tvg-id="Azteca7.mx@SD",Azteca 7 (1080p)
 http://187.245.231.226:8000/play/a0uz/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/Og17U9N.png" tvg-id="ADN40.mx@SD",ADN 40 (720p)
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/adn-40-720p.png" tvg-id="ADN40.mx@SD",ADN 40 (720p)
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/rRxgBtI.png" tvg-id="AztecaUno.mx@Plus1" tvg-shift="-1",Azteca Uno -1
-https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/g5ShxZ7.png" tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas
+#EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/las-estrellas.png" tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas
 https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/j2O4ndp.png" tvg-id="TelemundoInternacional.us@South",Telemundo Internacional (1080p)
+#EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/telemundo-internacional-1080p.png" tvg-id="TelemundoInternacional.us@South",Telemundo Internacional (1080p)
 http://138.121.15.230:9002/TELEMUNDO/index.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s116151_dark_360w_270h.png" tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas Latinoamérica
+#EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/las-estrellas-latinoamerica.png" tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas Latinoamérica
 http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s39719_dark_360w_270h.png" tvg-id="CaracolInternacional.co@SD",Caracol Internacional
+#EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/caracol-internacional.png" tvg-id="CaracolInternacional.co@SD",Caracol Internacional
 http://45.238.141.222:8000/play/a0oo/index.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/NuYwGok.png" tvg-id="TodoNovelas.es@SD",Todo Novelas (1080p)
+#EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/todo-novelas-1080p.png" tvg-id="TodoNovelas.es@SD",Todo Novelas (1080p)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s140026_dark_360w_270h.png" tvg-id="TNTNovelas.us@Colombia",TNT Novelas
+#EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tnt-novelas.png" tvg-id="TNTNovelas.us@Colombia",TNT Novelas
 http://181.78.79.131:8000/play/a0na
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/VGnbWjO.png" tvg-id="PasionesLatinAmerica.us@SD",Pasiones
+#EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/pasiones.png" tvg-id="PasionesLatinAmerica.us@SD",Pasiones
 http://15.204.246.24:8080/PasionesHD/index.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s37232_dark_360w_270h.png" tvg-id="TlnovelasMexico.mx@SD",Tlnovelas
+#EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tlnovelas.png" tvg-id="TlnovelasMexico.mx@SD",Tlnovelas
 http://167.249.23.102:8000/play/a0g8/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90653_dark_360w_270h.png" tvg-id="AMCLatinAmerica.us@Panregional",AMC
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/amc.png" tvg-id="AMCLatinAmerica.us@Panregional",AMC
 http://138.121.15.230:9002/AMC/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png" tvg-id="BomCine.es@SD",Bom Cine (576p)
-https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/bZWoDTg.png" tvg-id="CineSony.us@SD",Cine Sony
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cine-sony.png" tvg-id="CineSony.us@SD",Cine Sony
 http://186.148.196.82:8001/play/a0a4
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/bZWoDTg.png" tvg-id="CineSony.us@SD",Cine Sony (720p)
-http://186.148.196.82:8001/play/a0a4
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s105609_dark_360w_270h.png" tvg-id="Cinecanal.us@Panregional",Cinecanal
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cinecanal.png" tvg-id="Cinecanal.us@Panregional",Cinecanal
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s105609_dark_360w_270h.png" tvg-id="Cinecanal.us@South" tvg-shift="-2",Cinecanal Sur
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cinecanal.png" tvg-id="Cinecanal.us@South" tvg-shift="-2",Cinecanal Sur
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/2V0R0xT.png" tvg-id="CineLatino.mx@SD",CineLatino (720p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cinelatino-720p.png" tvg-id="CineLatino.mx@SD",CineLatino (720p)
 http://168.196.127.137:6001/play/a08o/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/cZWoJWD.png" tvg-id="CinemaxLatinAmerica.us@SD",Cinemax
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cinemax.png" tvg-id="CinemaxLatinAmerica.us@SD",Cinemax
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/SOLGQxQ.jpg" tvg-id="ClaroCinema.mx@SD",Claro Cinema (1080p)
-http://45.171.64.30:6060/play/a039/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://imgsvr.radiocut.site/get/crop/center/200/200/radio_logos/e1/3f/e13fc95c-ae19-4f1b-b8ca-2cef006919f1.png" tvg-id="CosmosTv.ar@HD",Cosmos Tv
-https://canaletaplus.com:3922/live/cosmoslive.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/oxycMeA.png" tvg-id="CRTelevision.pe@SD",CR Television (720p) [Not 24/7]
-https://live.obslivestream.com/crtvmux/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16288_dark_360w_270h.png" tvg-id="DePeliculaUS.us@SD",De Pelicula
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/de-pelicula.png" tvg-id="DePeliculaUS.us@SD",De Pelicula
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/nsttoEa.png" tvg-id="DHE.us@SD",DHE (1080p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/dhe-1080p.png" tvg-id="DHE.us@SD",DHE (1080p)
 http://15.204.246.24:8080/DHEHD/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://static.elektamedia.com/ch/entch.png" tvg-id="ENTChannel.uk@HD",ENT Channel (720p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/ent-channel-720p.png" tvg-id="ENTChannel.uk@HD",ENT Channel (720p)
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://static.elektamedia.com/ch/entf.png" tvg-id="ENTFamily.uk@HD",ENT Family (720p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/ent-family-720p.png" tvg-id="ENTFamily.uk@HD",ENT Family (720p)
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnIPTV/refs/heads/main/Golden_Blanco_2020.webp" tvg-id="GoldenPlus.mx@SD",Golden
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/golden.png" tvg-id="GoldenPlus.mx@SD",Golden
 http://45.5.118.152:8000/play/a03p/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://seeklogo.com/images/G/golden-edge-logo-B4A01BE953-seeklogo.com.png" tvg-id="GoldenEdge.mx@Panregional",Golden Edge (1080p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/golden-edge-1080p.png" tvg-id="GoldenEdge.mx@Panregional",Golden Edge (1080p)
 http://168.196.127.137:6001/play/a09p/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/JMa7jws.png" tvg-id="GoldenPremier.mx@SD",Golden Premier (1080p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/golden-premier-1080p.png" tvg-id="GoldenPremier.mx@SD",Golden Premier (1080p)
 http://200.229.147.210:9999/play/a00k/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/GBlvQBI.png" tvg-id="GoldenPremier2.mx@SD",Golden Premier 2 (1080p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/golden-premier-2-1080p.png" tvg-id="GoldenPremier2.mx@SD",Golden Premier 2 (1080p)
 http://200.229.147.210:9999/play/a00l/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15361_dark_360w_270h.png" tvg-id="HBOLatinAmerica.us@SD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",HBO
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo.png" tvg-id="HBOLatinAmerica.us@SD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
 https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s68140_dark_360w_270h.png" tvg-id="HBO2LatinAmerica.us@HD",HBO 2
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-2.png" tvg-id="HBO2LatinAmerica.us@HD",HBO 2
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s56092_dark_360w_270h.png" tvg-id="HBOFamilyLatinAmerica.us@SD",HBO Family
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-family.png" tvg-id="HBOFamilyLatinAmerica.us@SD",HBO Family
 http://45.171.64.30:6060/play/a00k/index.m3u8
-#EXTINF:-1 http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s68134_dark_360w_270h.png" tvg-id="HBOPopLatinAmerica.us@SD",HBO Pop
+#EXTINF:-1 http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-pop.png" tvg-id="HBOPopLatinAmerica.us@SD",HBO Pop
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Películas" tvg-logo="https://www.codice.tv/wp-content/uploads/2022/04/hbo-xtreme1.png" tvg-id="HBOXtremeLatinAmerica.us@SD",HBO Xtreme Latin America
+#EXTINF:-1 http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-xtreme-latin-america.png" tvg-id="HBOXtremeLatinAmerica.us@SD",HBO Xtreme Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/R9E6jEC.png" tvg-id="InvasivaTV.py@SD",Invasiva TV (720p)
-https://tv-omega-nine.vercel.app/hls/live.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://gia.tv/streams/pptv/208138.png" tvg-id="Maxcine.us@HD",MaxCine
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/maxcine.png" tvg-id="Maxcine.us@HD",MaxCine
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://gia.tv/streams/pptv/209163.png" tvg-id="Maxcine2.us@HD",MaxCine 2
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/maxcine-2.png" tvg-id="Maxcine2.us@HD",MaxCine 2
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://gia.tv/streams/pptv/208730.png" tvg-id="MaxcineComedy.us@HD",MaxCine Comedy
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/maxcine-comedy.png" tvg-id="MaxcineComedy.us@HD",MaxCine Comedy
 https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://gia.tv/streams/pptv/208817.png" tvg-id="MaxcineFamily.us@HD",MaxCine Family
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/maxcine-family.png" tvg-id="MaxcineFamily.us@HD",MaxCine Family
 https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://gia.tv/streams/pptv/209909.png" tvg-id="MaxcineKids.us@HD",MaxCine Kids
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/maxcine-kids.png" tvg-id="MaxcineKids.us@HD",MaxCine Kids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/TAjbaml.png" tvg-id="MC.mx@SD",MC (1080p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mc-1080p.png" tvg-id="MC.mx@SD",MC (1080p)
 http://168.196.127.137:6001/play/a070/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/aQdhJie.png" tvg-id="MegaFiccion.cl@SD",Mega Ficcion (1080p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mega-ficcion-1080p.png" tvg-id="MegaFiccion.cl@SD",Mega Ficcion (1080p)
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/H3PzGZW.png" tvg-id="MultiPremier.mx@SD",MultiPremier (1080p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/multipremier-1080p.png" tvg-id="MultiPremier.mx@SD",MultiPremier (1080p)
 http://168.196.127.137:6001/play/a08n/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/RUIyD9a.png" tvg-id="OndaTV.do@SD",Onda TV (Dominican Republic) (720p)
-https://cnn.hostlagarto.com/ondatv/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s70312_dark_360w_270h.png" tvg-id="SonyChannelAndes.us@SD",Sony Channel
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/sony-channel.png" tvg-id="SonyChannelAndes.us@SD",Sony Channel
 http://15.204.246.24:8080/SonyHD/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-id="SonyMovies.us@SD",Sony Movies
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/sony-movies.png" tvg-id="SonyMovies.us@SD",Sony Movies
 https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16499_dark_360w_270h.png" tvg-id="Space.ar@Panregional",Space (1080p)
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/space-1080p.png" tvg-id="Space.ar@Panregional",Space (1080p)
 http://45.171.64.30:6060/play/a04n/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s81785_dark_360w_270h.png" tvg-id="StarChannelLatinAmerica.us@Panregional",Star Channel
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/star-channel.png" tvg-id="StarChannelLatinAmerica.us@Panregional",Star Channel
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s29017_dark_360w_270h.png" tvg-id="StudioUniversalLatinAmerica.us@South",Studio Universal
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/studio-universal.png" tvg-id="StudioUniversalLatinAmerica.us@South",Studio Universal
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/QpDkrmT.png" tvg-id="TCMLatinAmerica.us@Chile",TCM
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tcm.png" tvg-id="TCMLatinAmerica.us@Chile",TCM
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s71727_dark_360w_270h.png" tvg-id="TNTLatinAmerica.us@Argentina",TNT
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tnt.png" tvg-id="TNTLatinAmerica.us@Argentina",TNT
 http://15.204.246.24:8080/TNTHD/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/XxfET68.png" tvg-id="UniversalCinema.us@SD" tvg-shift="-2.5",Universal Cinema
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/universal-cinema.png" tvg-id="UniversalCinema.us@SD" tvg-shift="-2.5",Universal Cinema
 http://45.167.1.138:8000/play/a06m
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s53218_dark_360w_270h.png" tvg-id="UniversalTVLatinAmerica.us@Panregional",Universal TV
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/universal-tv.png" tvg-id="UniversalTVLatinAmerica.us@Panregional",Universal TV
 http://15.204.246.24:8080/UniversalHD/index.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG003294GF.png_dark_360w_270h.png" tvg-id="WarnerChannel.us@South",Warner Channel
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/warner-channel.png" tvg-id="WarnerChannel.us@South",Warner Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG003294GF.png_dark_360w_270h.png" tvg-id="WarnerChannel.us@South",Warner Channel Sur
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/warner-channel.png" tvg-id="WarnerChannel.us@South",Warner Channel Sur
 http://38.134.250.110:8000/play/a029/index.m3u8
-#EXTINF:-1 group-title="Series" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-id="AMCenEspanol.us@SD",AMC en Espanol (1080p)
+#EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/amc-en-espanol-1080p.png" tvg-id="AMCenEspanol.us@SD",AMC en Espanol (1080p)
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Series" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-id="AMCenEspanol.us@SD",AMC en Español
-https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Series" tvg-logo="https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png" tvg-id="AMCSeriesLatinAmerica.us@Panregional",AMC Series
+#EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/amc-series.png" tvg-id="AMCSeriesLatinAmerica.us@Panregional",AMC Series
 http://45.171.64.30:6060/play/a005/index.m3u8
-#EXTINF:-1 group-title="Series" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s72534_dark_360w_270h.png" tvg-id="AXNLatinAmerica.us@South",AXN
+#EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/axn.png" tvg-id="AXNLatinAmerica.us@South",AXN
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
-#EXTINF:-1 group-title="Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-id="AXNLatinAmerica.us@Andes",AXN Latin America Andes (1080p)
+#EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/axn-latin-america-andes-1080p.png" tvg-id="AXNLatinAmerica.us@Andes",AXN Latin America Andes (1080p)
 http://181.78.8.199:8000/play/a0cu/index.m3u8
-#EXTINF:-1 group-title="Series" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/990f75eb-172d-42a8-bd8f-899ab38ba394/dle346g-728533d3-6a0e-4302-85ef-e1d800e847ee.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi85OTBmNzVlYi0xNzJkLTQyYTgtYmQ4Zi04OTlhYjM4YmEzOTQvZGxlMzQ2Zy03Mjg1MzNkMy02YTBlLTQzMDItODVlZi1lMWQ4MDBlODQ3ZWUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qpfxa0ELhoiGZHe6z_rbzj8dzlVssaWP8DXyhZBkR1Q" tvg-id="BBCDrama.uk@Spain",BBC Series
+#EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/bbc-series.png" tvg-id="BBCDrama.uk@Spain",BBC Series
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnIPTV/refs/heads/main/600x600.webp" tvg-id="UniversalCrime.us@East" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",Universal Crime
+#EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/universal-crime.png" tvg-id="UniversalCrime.us@East" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",Universal Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://i.imgur.com/KT4tdQs.png" tvg-id="NickJrLatinAmerica.us@Panregional",Nick Jr.
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/nick-jr.png" tvg-id="NickJrLatinAmerica.us@Panregional",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s54930_dark_360w_270h.png" tvg-id="DisneyXD.us@East",Disney XD (United States) (720p)
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16680_dark_360w_270h.png" tvg-id="DiscoveryKidsLatinAmerica.us@Panregional",Discovery Kids
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/disney-xd-united-states-720p.png" tvg-id="DisneyXD.us@East",Disney XD (United States) (720p)
+http://89.187.179.148:826/1368/gXwiagaXda/1672
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-kids.png" tvg-id="DiscoveryKidsLatinAmerica.us@Panregional",Discovery Kids
 http://181.224.200.5:2277/play/a00o/index.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-id="NickelodeonLatinAmerica.us@Panregional",Nickelodeon
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/nickelodeon.png" tvg-id="NickelodeonLatinAmerica.us@Panregional",Nickelodeon
 http://181.78.79.131:8000/play/a0qm
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-id="Tooncast.us@Panregional",Tooncast
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tooncast.png" tvg-id="Tooncast.us@Panregional",Tooncast
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s60506_dark_360w_270h.png" tvg-id="DisneyJrLatinAmerica.ar@NorthHD",Disney Jr.
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/disney-jr.png" tvg-id="DisneyJrLatinAmerica.ar@NorthHD",Disney Jr.
 http://190.14.10.19:16000/play/a02d/index.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s60048_dark_360w_270h.png" tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic",Cartoon Network
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cartoon-network.png" tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic",Cartoon Network
 http://158.172.217.18:8000/play/a03a/index.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s79589_dark_360w_270h.png" tvg-id="DisneyChannelLatinAmerica.ar@Center",Disney Channel
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/disney-channel.png" tvg-id="DisneyChannelLatinAmerica.ar@Center",Disney Channel
 http://181.78.8.199:8000/play/a0dn/index.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/2014_Disney_Channel_logo.svg" tvg-id="DisneyChannelLatinAmerica.ar@Mexico",Disney Channel Latin America Mexico (720p)
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/disney-channel-latin-america-mexico-720p.png" tvg-id="DisneyChannelLatinAmerica.ar@Mexico",Disney Channel Latin America Mexico (720p)
 http://45.166.93.156:9999/play/a0f3/index.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-id="CartoonNetworkLatinAmerica.us@NorthAtlantic",Cartoon Network Latin America North Atlantic (1080p)
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cartoon-network-latin-america-north-atlantic-1080p.png" tvg-id="CartoonNetworkLatinAmerica.us@NorthAtlantic",Cartoon Network Latin America North Atlantic (1080p)
 http://45.173.12.70:8000/play/a0fj
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://i.imgur.com/WxLHBwu.png" tvg-id="BabyFirst.us@US",BabyFirst (720p)
+#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/babyfirst-720p.png" tvg-id="BabyFirst.us@US",BabyFirst (720p)
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" tvg-id="DiscoveryScienceLatinAmerica.us@SD",Discovery Science Latin America (720p)
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-science-latin-america-720p.png" tvg-id="DiscoveryScienceLatinAmerica.us@SD",Discovery Science Latin America (720p)
 https://cdnbarinas.tvzamora.com/dscience/index.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://i.imgur.com/AqR0Jkn.png" tvg-id="DiscoveryTheaterLatinAmerica.us@SD",Discovery Theater Latin America (1080p)
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-theater-latin-america-1080p.png" tvg-id="DiscoveryTheaterLatinAmerica.us@SD",Discovery Theater Latin America (1080p)
 http://181.224.200.5:2277/play/a0bj/index.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://i.imgur.com/7uNdcWB.png" tvg-id="LoveNatureenEspanol.us@SD" http-user-agent="Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",Love Nature en Espanol (1080p)
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/love-nature-en-espanol-1080p.png" tvg-id="LoveNatureenEspanol.us@SD" http-user-agent="Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",Love Nature en Espanol (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18649_dark_360w_270h.png" tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-shift="-1",Animal Planet
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/animal-planet.png" tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-shift="-1",Animal Planet
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65342_dark_360w_270h.png" tvg-id="InvestigationDiscoveryLatinAmerica.us@South",Investigation Discovery
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/investigation-discovery.png" tvg-id="InvestigationDiscoveryLatinAmerica.us@South",Investigation Discovery
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s40137_dark_360w_270h.png" tvg-id="HistoryLatinAmerica.us@South",History
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/history.png" tvg-id="HistoryLatinAmerica.us@South",History
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s40137_dark_360w_270h.png" tvg-id="HistoryLatinAmerica.us@South",History Sur
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/history.png" tvg-id="HistoryLatinAmerica.us@South",History Sur
 http://15.204.246.24:8080/HistoryHD/index.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s80374_dark_360w_270h.png" tvg-id="History2LatinAmerica.us@Panregional",History 2
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/history-2.png" tvg-id="History2LatinAmerica.us@Panregional",History 2
 http://181.225.190.242:8000/play/a023
-#EXTINF:-1 group-title="Documental" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s25068_dark_360w_270h.png" tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/national-geographic.png" tvg-id="NationalGeographicLatinAmerica.us@Panregional",National Geographic
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-id="NatureTime.ca@LATAM",NatureTime LATAM (684p)
+#EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/naturetime-latam-684p.png" tvg-id="NatureTime.ca@LATAM",NatureTime LATAM (684p)
 https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8
-#EXTINF:-1 group-title="Documental" tvg-logo="https://i.imgur.com/nGSsUd4.png" tvg-id="BBCEarth.uk@US",BBC Earth US (1080p)
-https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/8MRNFb9.png" tvg-id="DW.de@Espanol",DW Espanol (1080p)
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/dw-espanol-1080p.png" tvg-id="DW.de@Espanol",DW Espanol (1080p)
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s30259_dark_360w_270h.png" tvg-id="ELatinAmerica.us@Colombia",E!
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/e.png" tvg-id="ELatinAmerica.us@Colombia",E!
 http://38.134.250.110:8000/play/a00x/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/1pQPxu3.png" tvg-id="DiscoveryTurboLatinAmerica.us@Panregional",Discovery Turbo
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-turbo.png" tvg-id="DiscoveryTurboLatinAmerica.us@Panregional",Discovery Turbo
 http://38.134.250.110:8000/play/a01y/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-id="RedBullTV.at@ES",Red Bull TV
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/red-bull-tv.png" tvg-id="RedBullTV.at@ES",Red Bull TV
 https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s56727_dark_360w_270h.png" tvg-id="USANetworkLatinAmerica.us@Panregional",USA Network
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/usa-network.png" tvg-id="USANetworkLatinAmerica.us@Panregional",USA Network
 https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s83573_dark_360w_270h.png" tvg-id="DiscoveryChannelLatinAmerica.us@Panregional",Discovery Channel
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-channel.png" tvg-id="DiscoveryChannelLatinAmerica.us@Panregional",Discovery Channel
 http://45.171.64.30:6060/play/a032/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/yNFmUkE.png" tvg-id="DiscoveryWorld.us@LatinAmerica",Discovery World (1080p)
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-world-1080p.png" tvg-id="DiscoveryWorld.us@LatinAmerica",Discovery World (1080p)
 http://168.196.127.137:6001/play/a097/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s83573_dark_360w_270h.png" tvg-id="DiscoveryChannelLatinAmerica.us@South",Discovery Channel Sur
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-channel.png" tvg-id="DiscoveryChannelLatinAmerica.us@South",Discovery Channel Sur
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/uc3zqcP.png" tvg-id="VePlus.ve@Venezuela",Ve Plus (720p)
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/ve-plus-720p.png" tvg-id="VePlus.ve@Venezuela",Ve Plus (720p)
 http://186.148.196.100:8000/play/a01d
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/i0Qexxd.png" tvg-id="HolaTVLatinAmerica.us@SD",Hola! TV
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hola-tv.png" tvg-id="HolaTVLatinAmerica.us@SD",Hola! TV
 http://15.204.246.24:8080/HOLATVHD/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s89197_dark_360w_270h.png" tvg-id="LifetimeLatinAmerica.us@Panregional",Lifetime
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/lifetime.png" tvg-id="LifetimeLatinAmerica.us@Panregional",Lifetime
 http://138.121.15.230:9002/LIFETIME/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12712_dark_360w_270h.png" tvg-id="MTVLatinAmerica.us@Panregional",MTV
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mtv.png" tvg-id="MTVLatinAmerica.us@Panregional",MTV
 https://streaming.onnethn.com/MTV/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10035_dark_360w_270h.png" tvg-id="AELatinAmerica.us@Panregional",A&E
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/a-e.png" tvg-id="AELatinAmerica.us@Panregional",A&E
 http://190.93.224.42/AYE/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s46442_dark_360w_270h.png" tvg-id="FXLatinAmerica.us@Panregional",FX
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/fx.png" tvg-id="FXLatinAmerica.us@Panregional",FX
 http://15.204.246.24:8080/FXHD/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/VUy8xIG.png" tvg-id="Historia.es@SD",Historia (1080p)
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/historia-1080p.png" tvg-id="Historia.es@SD",Historia (1080p)
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/9wxdWNQ.png" tvg-id="RCNNovelas.co@SD",RCN Novelas (1080p)
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/rcn-novelas-1080p.png" tvg-id="RCNNovelas.co@SD",RCN Novelas (1080p)
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/MJzuRAN.png" tvg-id="RCNMas.co@SD",RCN Mas (1080p)
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/rcn-mas-1080p.png" tvg-id="RCNMas.co@SD",RCN Mas (1080p)
 http://45.224.96.220:18000/play/a098/index.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/nxY84W5.png" tvg-id="NBC.us@WBTSCD",NBC WBTS-CD (1080p)
-https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a&ads.xumo_ifaType=&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/csBNi2L.png" tvg-id="13T.cl@SD",13TeleSeries
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/13teleseries.png" tvg-id="13T.cl@SD",13TeleSeries
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/Zfe2f5j.png" tvg-id="13C.cl@SD",13Cultura
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/13cultura.png" tvg-id="13C.cl@SD",13Cultura
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
-#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://i.imgur.com/OMQq19N.png" tvg-id="RuntimeEspanol.us@SD",Runtime en Español
+#EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/runtime-en-espanol.png" tvg-id="RuntimeEspanol.us@SD",Runtime en Español
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
-#EXTINF:-1 group-title="Cocina" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-id="ElGourmet.ar@Panregional",El Gourmet (1080p)
+#EXTINF:-1 group-title="Cocina" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/el-gourmet-1080p.png" tvg-id="ElGourmet.ar@Panregional",El Gourmet (1080p)
 http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-#EXTINF:-1 group-title="Cocina" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s91919_dark_360w_270h.png" tvg-id="FoodNetworkLatinAmerica.us@Panregional",Food Network
+#EXTINF:-1 group-title="Cocina" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/food-network.png" tvg-id="FoodNetworkLatinAmerica.us@Panregional",Food Network
 http://168.196.127.137:6001/play/a09v/index.m3u8
-#EXTINF:-1 group-title="Cocina" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s68065_dark_360w_270h.png" tvg-id="CookingChannel.us@SD",Cooking Channel (720p)
+#EXTINF:-1 group-title="Cocina" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/cooking-channel-720p.png" tvg-id="CookingChannel.us@SD",Cooking Channel (720p)
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
-#EXTINF:-1 group-title="Cocina" tvg-logo="https://i.imgur.com/ByMyRI9.png" tvg-id="ElGourmet.ar@South",El Gourmet South (1080p)
+#EXTINF:-1 group-title="Cocina" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/el-gourmet-1080p.png" tvg-id="ElGourmet.ar@South",El Gourmet South (1080p)
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
-#EXTINF:-1 group-title="Cocina" tvg-logo="https://i.imgur.com/YhFFxlE.png" tvg-id="bonappetit.us@SD",bon appetit (1080p)
+#EXTINF:-1 group-title="Cocina" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/bon-appetit-1080p.png" tvg-id="bonappetit.us@SD",bon appetit (1080p)
 https://bonappetit-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Cocina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" tvg-id="ElGourmet.ar@South",El Gourmet HD
-http://15.204.246.24:8080/ElGourmetHD/index.m3u8
-#EXTINF:-1 group-title="Comedia" tvg-logo="https://i.imgur.com/6xTD3G8.png" tvg-id="ComedyCentralenEspanol.us@SD",Comedy Central en Espanol
-https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8
-#EXTINF:-1 group-title="Comedia" tvg-logo="https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png" tvg-id="ComedyCentralPlutoTV.us@LatAm",Comedy Central Pluto TV
+#EXTINF:-1 group-title="Comedia" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/comedy-central-pluto-tv.png" tvg-id="ComedyCentralPlutoTV.us@LatAm",Comedy Central Pluto TV
 https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
-#EXTINF:-1 group-title="Comedia" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s55980_dark_360w_270h.png" tvg-id="DistritoComedia.mx@SD",Distrito Comedia (1080p)
+#EXTINF:-1 group-title="Comedia" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/distrito-comedia-1080p.png" tvg-id="DistritoComedia.mx@SD",Distrito Comedia (1080p)
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
-#EXTINF:-1 group-title="Comedia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" tvg-id="ComedyCentralLatinAmerica.us@Panregional",Comedy Central
+#EXTINF:-1 group-title="Comedia" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/comedy-central.png" tvg-id="ComedyCentralLatinAmerica.us@Panregional",Comedy Central
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
-#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://i.imgur.com/B26qL3e.png" tvg-id="SunChannel.ve@SD",Sun Channel (720p)
-http://168.196.127.137:6001/play/a06p/index.m3u8
-#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s111055_dark_360w_270h.png" tvg-id="HGTVLatinAmerica.us@Panregional",HGTV
+#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hgtv.png" tvg-id="HGTVLatinAmerica.us@Panregional",HGTV
 https://streaming.onnethn.com/HGTV/index.m3u8
-#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s97571_dark_360w_270h.png" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South",Discovery Home & Health
+#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-home-health.png" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South",Discovery Home & Health
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
-#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s73822_dark_360w_270h.png" tvg-id="TLCLatinAmerica.us@Panregional",TLC
+#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tlc.png" tvg-id="TLCLatinAmerica.us@Panregional",TLC
 http://38.134.250.110:8000/play/a00n/index.m3u8
-#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://i.imgur.com/FqFxog1.png" tvg-id="GarageTVLatinAmerica.ar@SD",Garage TV Latin America
+#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/garage-tv-latin-america.png" tvg-id="GarageTVLatinAmerica.ar@SD",Garage TV Latin America
 https://stream1.sersat.com/hls/garagetv.m3u8
-#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png" tvg-id="ElMueble.es@SD",El Mueble (720p)
+#EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/el-mueble-720p.png" tvg-id="ElMueble.es@SD",El Mueble (720p)
 https://jmp2.uk/plu-690dd10a37b131228d76d5b1.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://www.audiokiss.com/audiokiss/wp-content/uploads/sites/4/2021/02/audio_kiss_logo.png" tvg-id="Audiokiss.bo@SD",Audiokiss (1080p)
-https://master.tucableip.com/audiokisstv/index.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://static.elektamedia.com/ch/tmc_main.png" tvg-id="Totalmusic.uk@HD",Totalmusic (1080p)
+#EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/totalmusic-1080p.png" tvg-id="Totalmusic.uk@HD",Totalmusic (1080p)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/3UByLqb.png" tvg-id="MTVLive.us@SD" tvg-shift="-0.5",MTV Live (720p)
+#EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mtv-live-720p.png" tvg-id="MTVLive.us@SD" tvg-shift="-0.5",MTV Live (720p)
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/D7SwmuB.png" tvg-id="VevoLatino.us@SD",Vevo Latino (1080p)
+#EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/vevo-latino-1080p.png" tvg-id="VevoLatino.us@SD",Vevo Latino (1080p)
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-id="HTV.us@Argentina",HTV
+#EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/htv.png" tvg-id="HTV.us@Argentina",HTV
 http://45.171.64.30:6060/play/a012/index.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/NVxHxJn.png" tvg-id="TeleHit.mx@SD",TeleHit (1080p)
+#EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/telehit-1080p.png" tvg-id="TeleHit.mx@SD",TeleHit (1080p)
 http://186.148.196.100:8000/play/a01s
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/4DfnOTA.png" tvg-id="Bandamax.mx@SD",Bandamax (1080p)
+#EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/bandamax-1080p.png" tvg-id="Bandamax.mx@SD",Bandamax (1080p)
 http://181.78.106.127:5000/play/ca064/index.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/Ymk6j5o.png" tvg-id="13Festival.cl@SD",13 Festival (1080p)
+#EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/13-festival-1080p.png" tvg-id="13Festival.cl@SD",13 Festival (1080p)
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" tvg-id="FoxSports.ar@SD",Fox Sports (1080p)
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/fox-sports-1080p.png" tvg-id="FoxSports.ar@SD",Fox Sports (1080p)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" tvg-id="ESPNPremium.ar@HD",ESPN Premium HD (1080p)
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-premium-hd-1080p.png" tvg-id="ESPNPremium.ar@HD",ESPN Premium HD (1080p)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" tvg-id="ESPN7LatinAmerica.us@SD",ESPN 7 Latin America (1080p)
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-7-latin-america-1080p.png" tvg-id="ESPN7LatinAmerica.us@SD",ESPN 7 Latin America (1080p)
 https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" tvg-id="ESPN6LatinAmerica.us@SD",ESPN 6 Latin America (1080p)
-http://38.250.174.39:8199/play/a01a/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" tvg-id="ESPN3LatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN 3 Latin America (1080p)
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-6-latin-america-1080p.png" tvg-id="ESPN6LatinAmerica.us@SD" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN 6 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-3-latin-america-1080p.png" tvg-id="ESPN3LatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN 3 Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-id="ESPNLatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN Latin America (1080p)
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-latin-america-1080p.png" tvg-id="ESPNLatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/TyCSp.png" tvg-id="TyCSports.ar@SD",TyC Sports
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" tvg-id="ESPN4LatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN 4 Latin America (1080p)
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-4-latin-america-1080p.png" tvg-id="ESPN4LatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN 4 Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America (1080p)
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-5-latin-america-1080p.png" tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America (1080p)
 http://181.78.12.119:16123/play/ch19/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" tvg-id="ESPN2LatinAmerica.us@South",ESPN 2 Latin America (1080p)
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-2-latin-america-1080p.png" tvg-id="ESPN2LatinAmerica.us@South",ESPN 2 Latin America (1080p)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" tvg-id="ESPNLatinAmerica.us@Mexico",ESPN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
-https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s79968_dark_360w_270h.png" tvg-id="AztecaInternacional.mx@SD",Azteca Internacional
-https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-latin-america-1080p.png" tvg-id="ESPNLatinAmerica.us@Mexico",ESPN
+http://181.78.211.244:8005/play/a08q/index.m3u8
