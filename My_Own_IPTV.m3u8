@@ -187,7 +187,7 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8
 #EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://i.imgur.com/KT4tdQs.png" tvg-id="NickJrLatinAmerica.us@Panregional",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s54930_dark_360w_270h.png" tvg-id="DisneyXD.us@East",Disney XD (United States) (720p)
-http://89.187.179.148:826/1368/gXwiagaXda/1672
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
 #EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16680_dark_360w_270h.png" tvg-id="DiscoveryKidsLatinAmerica.us@Panregional",Discovery Kids
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-id="NickelodeonLatinAmerica.us@Panregional",Nickelodeon

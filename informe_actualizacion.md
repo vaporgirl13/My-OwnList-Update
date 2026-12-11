@@ -1,10 +1,16 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 169
-- Sin cambios: 138
-- Enlaces actualizados: 0
+- Sin cambios: 139
+- Enlaces actualizados: 1
 - Cambiados por estar marcados como caidos: 0
-- No estan hoy en iptv-org (se conserva el enlace anterior): 3
+- No estan hoy en iptv-org (se conserva el enlace anterior): 2
+
+## Enlaces actualizados
+
+| Lista | Canal | Antes | Ahora |
+|---|---|---|---|
+| My_Own_IPTV.m3u8 | Disney XD (United States) (720p) | 89.187.179.148:826 | chunk.tvnow247.today |
 
 ## Canales en pausa
 
@@ -38,7 +44,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **Caracol Internacional** (My_Own_IPTV.m3u8) - `http://45.5.117.57:8200/play/a0e9/index.m3u8`
 - **TNT Novelas** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0at/index.m3u8`
 - **AMC** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/AMCHD/index.m3u8`
-- **Bom Cine (576p)** (My_Own_IPTV.m3u8) - `https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8`
 - **Cosmos Tv** (My_Own_IPTV.m3u8) - `https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8`
 - **Golden Edge (1080p)** (My_Own_IPTV.m3u8) - `http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8`
 - **Golden Premier (1080p)** (My_Own_IPTV.m3u8) - `http://200.57.28.141:8540/play/a0ln`
@@ -67,7 +72,6 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
     - enlace: `http://15.204.246.24:8080/DHEHD/index.m3u8`
   - alternativa publicada: feed SD, calidad 1080p
     - enlace: `https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8`
-- **Disney XD (United States) (720p)** (My_Own_IPTV.m3u8) - `DisneyXD.us@East`
 - **Hola! TV** (My_Own_IPTV.m3u8) - `HolaTVLatinAmerica.us@SD`
   - alternativa publicada: feed SD, calidad 1080p
     - enlace: `http://15.204.246.24:8080/HOLATVHD/index.m3u8`
