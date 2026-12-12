@@ -11,6 +11,7 @@
 Se conserva el actual y el nombre sigue en respaldos_no_funcionan.txt; se reintenta en cada ejecucion.
 
 - **TNT Latin America (1080p)** - `http://45.171.64.30:6060/play/a03i/index.m3u8`
+- **Investigation Discovery Latin America (1080p)** - `http://38.250.174.39:8199/play/a03f/index.m3u8`
 
 ## No estan hoy en el index
 
