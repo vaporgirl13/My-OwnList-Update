@@ -6,6 +6,12 @@
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en el index (se conserva el enlace anterior): 4
 
+## Marcados como caidos pero sin otro enlace
+
+Se conserva el actual y el nombre sigue en respaldos_no_funcionan.txt; se reintenta en cada ejecucion.
+
+- **TNT Latin America (1080p)** - `http://45.171.64.30:6060/play/a03i/index.m3u8`
+
 ## No estan hoy en el index
 
 Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
