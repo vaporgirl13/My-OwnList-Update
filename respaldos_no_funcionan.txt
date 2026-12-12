@@ -1,0 +1,9 @@
+# Canales de Respaldos.m3u8 que no te cargan. Uno por linea, con el nombre tal como
+# esta en tu lista (no importan mayusculas ni minusculas). Las lineas con # se ignoran.
+#
+# Al guardar este archivo se ejecuta el actualizador: descarta el enlace actual del canal
+# y pone el siguiente publicado en el index de Romaxa55. Despues borra el nombre de aqui.
+# Si el enlace nuevo tampoco carga, vuelve a escribir el nombre.
+#
+# Ejemplo:
+# TNT Sports (Argentina)
