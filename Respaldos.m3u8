@@ -1,0 +1,54 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/fifa.png" group-title="Respaldo",FIFA+ Hispanic America (720p)
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/universal-tv.png" group-title="Respaldo",Universal TV Latin America Colombia (1080p)
+http://38.134.250.110:8000/play/a006/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/fox-central.png" group-title="Respaldo",FOX Central (1080p)
+http://181.78.106.127:5000/play/a009/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/tnt-sports.png" group-title="Respaldo",TNT Sports (Argentina)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/warner-channel.png" group-title="Respaldo",Warner Channel (1080p)
+https://cdnbarinas.tvzamora.com/warner/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/de-pelicula.png" group-title="Respaldo",De Pelicula Plus (1080p)
+http://200.115.120.1:8000/play/ca030/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/discovery-hh.png" group-title="Respaldo",Discovery Home & Health Latin America (1080p)
+https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/pasiones.png" group-title="Respaldo",Pasiones Latin America HD (1080p)
+https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/sony-channel.png" group-title="Respaldo",Sony Channel Andes HD (1080p)
+https://cdnbarinas.tvzamora.com/sony/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/TNT-White-Small.png" group-title="Respaldo",TNT Latin America (1080p)
+http://45.171.64.30:6060/play/a03i/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/star-tve.png" group-title="Respaldo",TVE Star HD (1080p)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/telefe.png" group-title="Respaldo",Telefe Internacional (1080p)
+http://200.115.120.1:8000/play/ca016/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/tlnovelas.png" group-title="Respaldo",Tlnovelas Latin America (1080p)
+http://138.121.15.230:9002/TELENOVELAS/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/multipremier-1080p.png" group-title="Respaldo",MultiPremier (1080p)
+http://168.196.127.137:6001/play/a08n/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/star-channel.png" group-title="Respaldo",Star Channel Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/star-channel.png" group-title="Respaldo",TCM Latin America South (1080p)
+http://45.171.64.30:6060/play/a014/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/investigation-discovery.png" group-title="Respaldo",Investigation Discovery Latin America (1080p)
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/TNT-White-Small.png" group-title="Respaldo",TNT Latin America Pacific (1080p)
+https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/az-corazon.png" group-title="Respaldo",Az Corazon (720p)
+http://200.115.120.1:8000/play/ca020/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bQdkyF9.png" group-title="Respaldo",IFC (1080p)
+http://23.237.104.106:8080/USA_IFC/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/syfy.png" group-title="Respaldo",SYFY (720p)
+http://23.237.104.106:8080/USA_SYFY/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/tve.png" group-title="Respaldo",TVE Internacional America HD (1080p) [Geo-blocked]
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/vevo-pop.png" group-title="Respaldo",Vevo Pop (1080p)
+https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
+#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/2qyl2y3.png" tvg-id="XITE.Nuevo.Latino.DUMMY.us",XITE Nuevo Latino (1080p)
+https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/telemundo.png" tvg-id="136631.samsungtvplus",Telemundo East HD (1080p)
+https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
+#EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/telemundo.png" tvg-id="WKAQ-DT.us_locals1",Telemundo Puerto Rico
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+#EXTM3U x-tvg-url="https://epgtalk.com/Latino_guide.xml.gz,https://epgtalk.com/US_guide.xml.gz,https://epgtalk.com/FreeTV_guide.xml.gz,https://epgtalk.com/guide.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CO1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_EC1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_SV1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UA1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz,https://www.open-epg.com/files/argentina4.xml,https://www.open-epg.com/files/venezuela.xml,https://www.open-epg.com/files/peru.xml,https://i.mjh.nz/SamsungTVPlus/all.xml"
