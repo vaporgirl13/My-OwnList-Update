@@ -1,7 +1,7 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 145
-- Sin cambios: 119
+- Sin cambios: 120
 - Enlaces actualizados: 0
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
@@ -19,7 +19,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **Venevision (576p)** (My_Own_IPTV.m3u8) - `http://181.78.8.199:8000/play/a0if/index.m3u8`
 - **Azteca Internacional** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0a3/index.m3u8`
 - **Las Estrellas** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/LasEstrellasHD/index.m3u8`
-- **Telemundo Internacional (1080p)** (My_Own_IPTV.m3u8) - `http://45.173.231.22:8000/play/a01h/index.m3u8`
 - **Caracol Internacional** (My_Own_IPTV.m3u8) - `http://45.5.117.57:8200/play/a0e9/index.m3u8`
 - **TNT Novelas** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0at/index.m3u8`
 - **AMC** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/AMCHD/index.m3u8`
