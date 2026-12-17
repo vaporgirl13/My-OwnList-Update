@@ -4,7 +4,7 @@
 - Sin cambios: 26
 - Enlaces actualizados: 0
 - Cambiados por estar marcados como caidos: 0
-- No estan hoy en el index (se conserva el enlace anterior): 5
+- No estan hoy en el index (se conserva el enlace anterior): 4
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -18,7 +18,6 @@ Se conserva el actual y el nombre sigue en respaldos_no_funcionan.txt; se reinte
 Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
 
 - **TNT Sports (Argentina)** - `http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8`
-- **Telefe Internacional (1080p)** - `http://200.115.120.1:8000/play/ca016/index.m3u8`
 - **XITE Nuevo Latino (1080p)** - `https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8`
 - **Telemundo East HD (1080p)** - `https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8`
 - **Telemundo Puerto Rico** - `https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8`
