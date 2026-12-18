@@ -1,10 +1,17 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 145
-- Sin cambios: 120
-- Enlaces actualizados: 0
+- Sin cambios: 119
+- Enlaces actualizados: 2
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
+
+## Enlaces actualizados
+
+| Lista | Canal | Antes | Ahora |
+|---|---|---|---|
+| My_Own_IPTV.m3u8 | Universal TV | 15.204.246.24:8080 | 138.121.15.230:9002 |
+| My_Own_IPTV.m3u8 | ESPN 6 Latin America (1080p) | 360tv-live1.boldmss.com | 38.250.174.39:8199 |
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -35,7 +42,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **HGTV** (My_Own_IPTV.m3u8) - `http://38.87.224.19:2220/play/a01p/index.m3u8`
 - **Fox Sports (1080p)** (My_Own_IPTV.m3u8) - `http://138.59.227.20:8000/play/a085/index.m3u8`
 - **ESPN Premium HD (1080p)** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0ao/index.m3u8`
-- **ESPN 6 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8`
 - **ESPN 2 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8`
 - **ESPN** (My_Own_IPTV.m3u8) - `https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8`
 
