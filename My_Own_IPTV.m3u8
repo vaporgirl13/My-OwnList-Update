@@ -55,7 +55,7 @@ http://45.238.141.222:8000/play/a0oo/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/todo-novelas-1080p.png" tvg-id="TodoNovelas.es@SD",Todo Novelas (1080p)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tnt-novelas.png" tvg-id="TNTNovelas.us@Colombia",TNT Novelas
-http://181.78.79.131:8000/play/a0na
+http://190.93.224.42/TNT-NOVELAS/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/pasiones.png" tvg-id="PasionesLatinAmerica.us@SD",Pasiones
 http://15.204.246.24:8080/PasionesHD/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tlnovelas.png" tvg-id="TlnovelasMexico.mx@SD",Tlnovelas
