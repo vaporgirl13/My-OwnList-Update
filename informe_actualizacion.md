@@ -1,7 +1,7 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 145
-- Sin cambios: 123
+- Sin cambios: 124
 - Enlaces actualizados: 1
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 3
@@ -10,7 +10,7 @@
 
 | Lista | Canal | Antes | Ahora |
 |---|---|---|---|
-| My_Own_IPTV.m3u8 | TNT Novelas | 181.78.79.131:8000 | 190.93.224.42 |
+| My_Own_IPTV.m3u8 | Disney XD (United States) (720p) | chunk.tvnow247.today | edge01.cdn.omxx.net |
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -25,7 +25,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **Venevision (576p)** (My_Own_IPTV.m3u8) - `http://181.78.8.199:8000/play/a0if/index.m3u8`
 - **Las Estrellas** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/LasEstrellasHD/index.m3u8`
 - **Caracol Internacional** (My_Own_IPTV.m3u8) - `http://45.5.117.57:8200/play/a0e9/index.m3u8`
-- **AMC** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/AMCHD/index.m3u8`
 - **Golden Edge (1080p)** (My_Own_IPTV.m3u8) - `http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8`
 - **Golden Premier (1080p)** (My_Own_IPTV.m3u8) - `http://200.57.28.141:8540/play/a0ln`
 - **Golden Premier 2 (1080p)** (My_Own_IPTV.m3u8) - `http://200.57.28.141:8540/play/a0lo`
@@ -66,6 +65,8 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
     - enlace: `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8`
     - User-Agent: `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18`
 - **Hola! TV** (My_Own_IPTV.m3u8) - `HolaTVLatinAmerica.us@SD`
+  - alternativa publicada: feed Panregional, calidad 720p
+    - enlace: `https://streaming.onnethn.com/HOLA_TV/playlist.m3u8`
   - alternativa publicada: feed SD, calidad 1080p
     - enlace: `http://15.204.246.24:8080/HOLATVHD/index.m3u8`
   - alternativa publicada: feed SD, calidad 1080p
