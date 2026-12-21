@@ -268,7 +268,7 @@ http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/vevo-latino-1080p.png" tvg-id="VevoLatino.us@SD",Vevo Latino (1080p)
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/htv.png" tvg-id="HTV.us@Argentina",HTV
-http://45.171.64.30:6060/play/a012/index.m3u8
+http://190.121.140.222:8081/HTV/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/telehit-1080p.png" tvg-id="TeleHit.mx@SD",TeleHit (1080p)
 http://186.148.196.100:8000/play/a01s
 #EXTINF:-1 group-title="Música" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/bandamax-1080p.png" tvg-id="Bandamax.mx@SD",Bandamax (1080p)

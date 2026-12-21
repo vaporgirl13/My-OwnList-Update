@@ -4,13 +4,13 @@
 - Sin cambios: 124
 - Enlaces actualizados: 1
 - Cambiados por estar marcados como caidos: 0
-- No estan hoy en iptv-org (se conserva el enlace anterior): 3
+- No estan hoy en iptv-org (se conserva el enlace anterior): 4
 
 ## Enlaces actualizados
 
 | Lista | Canal | Antes | Ahora |
 |---|---|---|---|
-| My_Own_IPTV.m3u8 | Disney XD (United States) (720p) | chunk.tvnow247.today | edge01.cdn.omxx.net |
+| My_Own_IPTV.m3u8 | HTV | 45.171.64.30:6060 | 190.121.140.222:8081 |
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -35,7 +35,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **MTV** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/MTVHD/index.m3u8`
 - **A&E** (My_Own_IPTV.m3u8) - `http://138.121.15.230:9002/A&E/index.m3u8`
 - **HGTV** (My_Own_IPTV.m3u8) - `http://38.87.224.19:2220/play/a01p/index.m3u8`
-- **Fox Sports (1080p)** (My_Own_IPTV.m3u8) - `http://138.59.227.20:8000/play/a085/index.m3u8`
 - **ESPN 2 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8`
 - **ESPN** (My_Own_IPTV.m3u8) - `https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8`
 
@@ -61,6 +60,8 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
     - enlace: `https://cdnbarinas.tvzamora.com/tnthd/index.m3u8`
   - alternativa publicada: feed Pacific, calidad 1080p
     - enlace: `http://38.250.174.39:8199/play/a03b/index.m3u8`
+  - alternativa publicada: feed Pacific, calidad 1080p
+    - enlace: `http://190.121.140.222:8081/TNT/index.m3u8`
   - alternativa publicada: feed South, calidad -
     - enlace: `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8`
     - User-Agent: `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18`
@@ -71,4 +72,7 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
     - enlace: `http://15.204.246.24:8080/HOLATVHD/index.m3u8`
   - alternativa publicada: feed SD, calidad 1080p
     - enlace: `http://168.196.127.137:6001/play/a03q/index.m3u8`
+- **Fox Sports (1080p)** (My_Own_IPTV.m3u8) - `FoxSports.ar@SD`
+  - alternativa publicada: feed HD, calidad -
+    - enlace: `http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8`
 
