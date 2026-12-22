@@ -10,7 +10,7 @@
 
 | Lista | Canal | Antes | Ahora |
 |---|---|---|---|
-| My_Own_IPTV.m3u8 | HTV | 45.171.64.30:6060 | 190.121.140.222:8081 |
+| My_Own_IPTV.m3u8 | Disney XD (United States) (720p) | edge01.cdn.omxx.net | edge02.cdn.omxx.net |
 
 ## Marcados como caidos pero sin otro enlace
 
