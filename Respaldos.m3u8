@@ -34,7 +34,7 @@ http://45.171.64.30:6060/play/a014/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/investigation-discovery.png" group-title="Respaldo",Investigation Discovery Latin America (1080p)
 http://38.250.174.39:8199/play/a03f/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/TNT-White-Small.png" group-title="Respaldo",TNT Latin America Pacific (1080p)
-https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+http://38.250.174.39:8199/play/a03b/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/refs/heads/main/Logos/az-corazon.png" group-title="Respaldo",Az Corazon (720p)
 http://200.115.120.1:8000/play/ca020/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/bQdkyF9.png" group-title="Respaldo",IFC (1080p)
