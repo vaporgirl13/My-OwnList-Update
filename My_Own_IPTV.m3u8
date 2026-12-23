@@ -12,7 +12,7 @@ http://190.93.224.42/ATV/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/canal-5.png" tvg-id="Canal5.mx@XETTDT",Canal 5
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/el-trece-internacional-latin-america.png" tvg-id="ElTreceInternacionalLatinAmerica.ar@SD",El Trece Internacional Latin America
-https://cdnbarinas.tvzamora.com/eltrece/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/rcn-hd2-1080p.png" tvg-id="RCNHD2.co@SD",RCN HD2 (1080p)
 http://181.78.14.26:4000/play/a07m/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mega.png" tvg-id="Mega.cl@SD",Mega
@@ -95,12 +95,10 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-family.png" tvg-id="HBOFamilyLatinAmerica.us@SD",HBO Family
 http://45.171.64.30:6060/play/a00k/index.m3u8
-#EXTINF:-1 http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-pop.png" tvg-id="HBOPopLatinAmerica.us@SD",HBO Pop
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
-#EXTINF:-1 http-user-agent="Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36" group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-xtreme-latin-america.png" tvg-id="HBOXtremeLatinAmerica.us@SD",HBO Xtreme Latin America
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
-https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-pop.png" tvg-id="HBOPopLatinAmerica.us@SD",HBO Pop
+http://15.204.246.24:8080/HBOPOPHD/index.m3u8
+#EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hbo-xtreme-latin-america.png" tvg-id="HBOXtremeLatinAmerica.us@SD",HBO Xtreme Latin America
+http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/maxcine.png" tvg-id="Maxcine.us@HD",MaxCine
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/maxcine-2.png" tvg-id="Maxcine2.us@HD",MaxCine 2
@@ -120,7 +118,7 @@ http://168.196.127.137:6001/play/a08n/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/sony-channel.png" tvg-id="SonyChannelAndes.us@SD",Sony Channel
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/sony-movies.png" tvg-id="SonyMovies.us@SD",Sony Movies
-https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
+http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/space-1080p.png" tvg-id="Space.ar@Panregional",Space (1080p)
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/star-channel.png" tvg-id="StarChannelLatinAmerica.us@Panregional",Star Channel
@@ -175,14 +173,14 @@ http://45.173.12.70:8000/play/a0fj
 #EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/babyfirst-720p.png" tvg-id="BabyFirst.us@US",BabyFirst (720p)
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-science-latin-america-720p.png" tvg-id="DiscoveryScienceLatinAmerica.us@SD",Discovery Science Latin America (720p)
-https://cdnbarinas.tvzamora.com/dscience/index.m3u8
+http://45.171.64.30:6060/play/a007/index.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-theater-latin-america-1080p.png" tvg-id="DiscoveryTheaterLatinAmerica.us@SD",Discovery Theater Latin America (1080p)
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/love-nature-en-espanol-1080p.png" tvg-id="LoveNatureenEspanol.us@SD" http-user-agent="Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",Love Nature en Espanol (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/animal-planet.png" tvg-id="AnimalPlanetLatinAmerica.us@HD" tvg-shift="-1",Animal Planet
-https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+http://200.50.155.180:8010/play/animal/index.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/investigation-discovery.png" tvg-id="InvestigationDiscoveryLatinAmerica.us@South",Investigation Discovery
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
 #EXTINF:-1 group-title="Documental" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/history.png" tvg-id="HistoryLatinAmerica.us@South",History
@@ -283,15 +281,13 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-6-latin-america-1080p.png" tvg-id="ESPN6LatinAmerica.us@SD",ESPN 6 Latin America (1080p)
 http://38.250.174.39:8199/play/a01a/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-3-latin-america-1080p.png" tvg-id="ESPN3LatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN 3 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-3-latin-america-1080p.png" tvg-id="ESPN3LatinAmerica.us@South",ESPN 3 Latin America (1080p)
+http://38.250.174.39:8199/play/a01l/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-latin-america-1080p.png" tvg-id="ESPNLatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN Latin America (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-4-latin-america-1080p.png" tvg-id="ESPN4LatinAmerica.us@South" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",ESPN 4 Latin America (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
+#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-4-latin-america-1080p.png" tvg-id="ESPN4LatinAmerica.us@South",ESPN 4 Latin America (1080p)
+http://38.250.174.39:8199/play/a03i/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-5-latin-america-1080p.png" tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America (1080p)
 http://181.78.12.119:16123/play/ch19/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-2-latin-america-1080p.png" tvg-id="ESPN2LatinAmerica.us@South",ESPN 2 Latin America (1080p)

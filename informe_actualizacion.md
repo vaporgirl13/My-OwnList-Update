@@ -1,16 +1,23 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 145
-- Sin cambios: 124
-- Enlaces actualizados: 1
+- Sin cambios: 115
+- Enlaces actualizados: 8
 - Cambiados por estar marcados como caidos: 0
-- No estan hoy en iptv-org (se conserva el enlace anterior): 4
+- No estan hoy en iptv-org (se conserva el enlace anterior): 6
 
 ## Enlaces actualizados
 
 | Lista | Canal | Antes | Ahora |
 |---|---|---|---|
-| My_Own_IPTV.m3u8 | Disney XD (United States) (720p) | edge01.cdn.omxx.net | edge02.cdn.omxx.net |
+| My_Own_IPTV.m3u8 | El Trece Internacional Latin America | cdnbarinas.tvzamora.com | 45.184.109.10 |
+| My_Own_IPTV.m3u8 | HBO Pop | cdnbarinas.tvzamora.com | 15.204.246.24:8080 |
+| My_Own_IPTV.m3u8 | HBO Xtreme Latin America | cdnbarinas.tvzamora.com | 181.78.61.202:8000 |
+| My_Own_IPTV.m3u8 | Sony Movies | cdnbarinas.tvzamora.com | 15.204.246.24:8080 |
+| My_Own_IPTV.m3u8 | Discovery Science Latin America (720p) | cdnbarinas.tvzamora.com | 45.171.64.30:6060 |
+| My_Own_IPTV.m3u8 | Animal Planet | cdnbarinas.tvzamora.com | 200.50.155.180:8010 |
+| My_Own_IPTV.m3u8 | ESPN 3 Latin America (1080p) | 360tv-live1.boldmss.com | 38.250.174.39:8199 |
+| My_Own_IPTV.m3u8 | ESPN 4 Latin America (1080p) | 360tv-live1.boldmss.com | 38.250.174.39:8199 |
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -50,14 +57,10 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
 - **TNT** (My_Own_IPTV.m3u8) - `TNTLatinAmerica.us@Argentina`
   - alternativa publicada: feed Brazil, calidad 720p
     - enlace: `http://15.204.246.24:8080/TNTHD/index.m3u8`
-  - alternativa publicada: feed Brazil, calidad 720p
-    - enlace: `https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8`
   - alternativa publicada: feed Center, calidad 1080p
     - enlace: `http://45.171.64.30:6060/play/a03i/index.m3u8`
   - alternativa publicada: feed Colombia, calidad 1080p
     - enlace: `http://181.78.211.244:8005/play/a09g/index.m3u8`
-  - alternativa publicada: feed Pacific, calidad 1080p
-    - enlace: `https://cdnbarinas.tvzamora.com/tnthd/index.m3u8`
   - alternativa publicada: feed Pacific, calidad 1080p
     - enlace: `http://38.250.174.39:8199/play/a03b/index.m3u8`
   - alternativa publicada: feed Pacific, calidad 1080p
@@ -75,4 +78,14 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
 - **Fox Sports (1080p)** (My_Own_IPTV.m3u8) - `FoxSports.ar@SD`
   - alternativa publicada: feed HD, calidad -
     - enlace: `http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8`
+- **ESPN 7 Latin America (1080p)** (My_Own_IPTV.m3u8) - `ESPN7LatinAmerica.us@SD`
+- **ESPN Latin America (1080p)** (My_Own_IPTV.m3u8) - `ESPNLatinAmerica.us@South`
+  - alternativa publicada: feed Argentina, calidad -
+    - enlace: `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8`
+    - User-Agent: `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18`
+  - alternativa publicada: feed Colombia, calidad 1080p
+    - enlace: `http://181.78.211.244:8005/play/a08q/index.m3u8`
+  - alternativa publicada: feed Mexico, calidad -
+    - enlace: `https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8`
+    - User-Agent: `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36`
 
