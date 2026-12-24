@@ -1,14 +1,10 @@
 # Informe de actualizacion de Respaldos
 
 - Canales revisados: 26
-- Sin cambios: 25
-- Enlaces actualizados: 1
+- Sin cambios: 26
+- Enlaces actualizados: 0
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en el index (se conserva el enlace anterior): 9
-
-## Enlaces actualizados
-
-- **TNT Latin America Pacific (1080p)**: `https://cdnbarinas.tvzamora.com/tnthd/index.m3u8` -> `http://38.250.174.39:8199/play/a03b/index.m3u8`
 
 ## Marcados como caidos pero sin otro enlace
 
