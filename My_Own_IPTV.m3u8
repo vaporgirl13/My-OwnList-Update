@@ -288,8 +288,9 @@ http://38.250.174.39:8199/play/a01l/index.m3u8
 https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-4-latin-america-1080p.png" tvg-id="ESPN4LatinAmerica.us@South",ESPN 4 Latin America (1080p)
 http://38.250.174.39:8199/play/a03i/index.m3u8
-#EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-5-latin-america-1080p.png" tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America (1080p)
-http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:-1 http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18" group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-5-latin-america-1080p.png" tvg-id="ESPN5LatinAmerica.us@South",ESPN 5 Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-2-latin-america-1080p.png" tvg-id="ESPN2LatinAmerica.us@South",ESPN 2 Latin America (1080p)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 group-title="Deportes" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/espn-latin-america-1080p.png" tvg-id="ESPNLatinAmerica.us@Mexico",ESPN

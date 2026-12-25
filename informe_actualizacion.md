@@ -1,10 +1,16 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 145
-- Sin cambios: 123
-- Enlaces actualizados: 0
+- Sin cambios: 122
+- Enlaces actualizados: 1
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 6
+
+## Enlaces actualizados
+
+| Lista | Canal | Antes | Ahora |
+|---|---|---|---|
+| My_Own_IPTV.m3u8 | ESPN 5 Latin America (1080p) | 181.78.12.119:16123 | bantel-cdn1.iptvperu.tv:1936 |
 
 ## Marcados como caidos pero sin otro enlace
 
