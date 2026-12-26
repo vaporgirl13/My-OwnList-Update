@@ -1,8 +1,8 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 145
-- Sin cambios: 122
-- Enlaces actualizados: 1
+- Sin cambios: 116
+- Enlaces actualizados: 8
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 6
 
@@ -10,7 +10,14 @@
 
 | Lista | Canal | Antes | Ahora |
 |---|---|---|---|
-| My_Own_IPTV.m3u8 | ESPN 5 Latin America (1080p) | 181.78.12.119:16123 | bantel-cdn1.iptvperu.tv:1936 |
+| My_Own_IPTV.m3u8 | ATV | 190.93.224.42 | 38.250.174.39:8199 |
+| My_Own_IPTV.m3u8 | Mega | tr.live.clarovtrcdn.vtrplay.com | 186.33.57.100:8000 |
+| My_Own_IPTV.m3u8 | TNT Novelas | 190.93.224.42 | 38.250.174.39:8199 |
+| My_Own_IPTV.m3u8 | Universal TV | 138.121.15.230:9002 | 38.250.174.39:8199 |
+| My_Own_IPTV.m3u8 | AXN Latin America Andes (1080p) | 181.78.8.199:8000 | 38.250.174.39:8199 |
+| My_Own_IPTV.m3u8 | Discovery World (1080p) | 168.196.127.137:6001 | 38.250.174.39:8199 |
+| My_Own_IPTV.m3u8 | A&E | 190.93.224.42 | 38.250.174.39:8199 |
+| My_Own_IPTV.m3u8 | Comedy Central | 190.93.224.42 | 38.250.174.39:8199 |
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -33,7 +40,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **History 2** (My_Own_IPTV.m3u8) - `http://138.121.15.230:9002/HISTORY-2/index.m3u8`
 - **USA Network** (My_Own_IPTV.m3u8) - `http://138.121.15.230:9002/USA/index.m3u8`
 - **MTV** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/MTVHD/index.m3u8`
-- **A&E** (My_Own_IPTV.m3u8) - `http://138.121.15.230:9002/A&E/index.m3u8`
 - **HGTV** (My_Own_IPTV.m3u8) - `http://38.87.224.19:2220/play/a01p/index.m3u8`
 - **ESPN 2 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8`
 - **ESPN** (My_Own_IPTV.m3u8) - `https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8`
@@ -43,10 +49,6 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
 
 - **DHE (1080p)** (My_Own_IPTV.m3u8) - `DHE.us@SD`
-  - alternativa publicada: feed SD, calidad 1080p
-    - enlace: `http://15.204.246.24:8080/DHEHD/index.m3u8`
-  - alternativa publicada: feed SD, calidad 1080p
-    - enlace: `https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8`
 - **TNT** (My_Own_IPTV.m3u8) - `TNTLatinAmerica.us@Argentina`
   - alternativa publicada: feed Brazil, calidad 720p
     - enlace: `http://15.204.246.24:8080/TNTHD/index.m3u8`

@@ -8,7 +8,7 @@ http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/venevision-576p.png" tvg-id="Venevision.ve@SD",Venevision (576p)
 http://200.59.191.177:8000/play/a0li/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/atv.png" tvg-id="ATV.pe@SD" tvg-shift="1",ATV
-http://190.93.224.42/ATV/index.m3u8
+http://38.250.174.39:8199/play/a03x/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/canal-5.png" tvg-id="Canal5.mx@XETTDT",Canal 5
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/el-trece-internacional-latin-america.png" tvg-id="ElTreceInternacionalLatinAmerica.ar@SD",El Trece Internacional Latin America
@@ -16,7 +16,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/rcn-hd2-1080p.png" tvg-id="RCNHD2.co@SD",RCN HD2 (1080p)
 http://181.78.14.26:4000/play/a07m/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mega.png" tvg-id="Mega.cl@SD",Mega
-http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+http://186.33.57.100:8000/play/a1h4/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/caracol-hd2-1080p.png" tvg-id="CaracolHD2.co@SD",Caracol HD2 (1080p)
 http://181.78.14.26:4000/play/a00d/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/latina-1080p.png" tvg-id="Latina.pe@SD",Latina (1080p)
@@ -55,7 +55,7 @@ http://45.238.141.222:8000/play/a0oo/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/todo-novelas-1080p.png" tvg-id="TodoNovelas.es@SD",Todo Novelas (1080p)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tnt-novelas.png" tvg-id="TNTNovelas.us@Colombia",TNT Novelas
-http://190.93.224.42/TNT-NOVELAS/index.m3u8
+http://38.250.174.39:8199/play/a01k/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/pasiones.png" tvg-id="PasionesLatinAmerica.us@SD",Pasiones
 http://15.204.246.24:8080/PasionesHD/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/tlnovelas.png" tvg-id="TlnovelasMexico.mx@SD",Tlnovelas
@@ -132,7 +132,7 @@ http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/universal-cinema.png" tvg-id="UniversalCinema.us@SD" tvg-shift="-2.5",Universal Cinema
 http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/universal-tv.png" tvg-id="UniversalTVLatinAmerica.us@Panregional",Universal TV
-http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
+http://38.250.174.39:8199/play/a01f/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/warner-channel.png" tvg-id="WarnerChannel.us@South",Warner Channel
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/warner-channel.png" tvg-id="WarnerChannel.us@South",Warner Channel Sur
@@ -144,7 +144,7 @@ http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/axn.png" tvg-id="AXNLatinAmerica.us@South",AXN
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 #EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/axn-latin-america-andes-1080p.png" tvg-id="AXNLatinAmerica.us@Andes",AXN Latin America Andes (1080p)
-http://181.78.8.199:8000/play/a0cu/index.m3u8
+http://38.250.174.39:8199/play/a03e/index.m3u8
 #EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/bbc-series.png" tvg-id="BBCDrama.uk@Spain",BBC Series
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Series" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/universal-crime.png" tvg-id="UniversalCrime.us@East" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",Universal Crime
@@ -206,7 +206,7 @@ https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-channel.png" tvg-id="DiscoveryChannelLatinAmerica.us@Panregional",Discovery Channel
 http://45.171.64.30:6060/play/a032/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-world-1080p.png" tvg-id="DiscoveryWorld.us@LatinAmerica",Discovery World (1080p)
-http://168.196.127.137:6001/play/a097/index.m3u8
+http://38.250.174.39:8199/play/a01i/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-channel.png" tvg-id="DiscoveryChannelLatinAmerica.us@South",Discovery Channel Sur
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/ve-plus-720p.png" tvg-id="VePlus.ve@Venezuela",Ve Plus (720p)
@@ -218,7 +218,7 @@ http://138.121.15.230:9002/LIFETIME/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/mtv.png" tvg-id="MTVLatinAmerica.us@Panregional",MTV
 https://streaming.onnethn.com/MTV/playlist.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/a-e.png" tvg-id="AELatinAmerica.us@Panregional",A&E
-http://190.93.224.42/AYE/index.m3u8
+http://38.250.174.39:8199/play/a012/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/fx.png" tvg-id="FXLatinAmerica.us@Panregional",FX
 http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1 group-title="Entretenimiento" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/historia-1080p.png" tvg-id="Historia.es@SD",Historia (1080p)
@@ -248,7 +248,7 @@ https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8
 #EXTINF:-1 group-title="Comedia" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/distrito-comedia-1080p.png" tvg-id="DistritoComedia.mx@SD",Distrito Comedia (1080p)
 http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 group-title="Comedia" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/comedy-central.png" tvg-id="ComedyCentralLatinAmerica.us@Panregional",Comedy Central
-http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+http://38.250.174.39:8199/play/a01d/index.m3u8
 #EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/hgtv.png" tvg-id="HGTVLatinAmerica.us@Panregional",HGTV
 https://streaming.onnethn.com/HGTV/index.m3u8
 #EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://raw.githubusercontent.com/vaporgirl13/My-OwnEPG/main/Logos/discovery-home-health.png" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South",Discovery Home & Health
